@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN" 
+	"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+  
+	<class name="com.feedsky.search.model.Rss" table="rss_center">
+		<id name="rssId" column="rssId" type="java.lang.Integer">
+			<generator class="native" />
+		</id>
+		
+		<property name="title" column="title" length="255" not-null="false" />
+		<property name="rssLink" column="rssLink" length="255" not-null="false" />
+		<property name="rssLinkMd5" column="rssLinkMd5" length="64" not-null="false" />
+		<property name="link" column="link" length="255" not-null="false" />
+		<property name="linkMd5" column="linkMd5" length="64" not-null="false" />
+		<property name="rssType" column="rssType" length="64" not-null="false" />
+		<property name="crawlerLevel" column="crawlerLevel" length="20" not-null="false" />
+		<property name="site" column="site" length="255" not-null="false" />
+		<property name="description" column="description" length="255" not-null="false" />
+		<property name="updates" column="updates" length="255" not-null="false" />
+		<property name="lang" column="lang" length="10" not-null="false" />
+		<property name="authors" column="authors" length="255" not-null="false" />
+		<property name="tags" column="255" length="10" not-null="false" />
+		<property name="img" column="img" length="64" not-null="false" />
+		<property name="friends" column="friends" length="255" not-null="false" />
+		<property name="clazz" column="clazz" length="255" not-null="false" />
+		<property name="clazzs" column="clazzs" length="255" not-null="false" />
+		<property name="gender" column="gender" length="10" not-null="false" />
+		<property name="rssRank" column="rssRank" type="java.lang.Float" not-null="false" />
+		<property name="averRank" column="averRank" type="java.lang.Float" not-null="false" />
+		<property name="pageRank" column="pageRank" type="java.lang.Float" not-null="false" />
+		<property name="age" column="age" type="java.lang.Float" not-null="false" />
+		<property name="isActive" column="isActive"  type="java.lang.Integer"  not-null="false" />
+		<property name="contact" column="contact" length="255" not-null="false" />
+		<property name="addr" column="addr" length="255" not-null="false" />
+		<property name="updateTime" column="updateTime" not-null="false" />
+		<property name="createTime" column="createTime" not-null="true"  />
+	</class>
+
+</hibernate-mapping>
+
