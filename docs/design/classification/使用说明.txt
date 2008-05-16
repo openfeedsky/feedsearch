@@ -1,0 +1,4 @@
+训练文件索引 com.feedsky.classify.train.index.TrainIndex
+索引文件训练 com.feedsky.classify.train.naivebayes.GeneratorDirectory
+分类识别     com.feedsky.classify.work.naivebayes.Classifyer
+准确度评测   com.feedsky.classify.work.naivebayes.Test

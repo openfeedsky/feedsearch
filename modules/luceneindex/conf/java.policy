@@ -1,0 +1,7 @@
+/* AUTOMATICALLY GENERATED ON Thu Jun 07 16:45:10 CST 2007*/
+/* DO NOT EDIT */
+
+grant {
+  permission java.security.AllPermission;
+};
+

@@ -1,0 +1,20 @@
+grant{
+    permission java.net.SocketPermission 
+    "*:1024-65535", "connect,accept";
+    
+    permission java.net.SocketPermission 
+    "*:80", "connect";
+    
+    permission java.security.AllPermission;
+    
+     // permission java.io.FilePermission
+    // "/home/yzhao/test_arc/index_of_xmlfiles/*",   "read,write";
+   // "E:\\test_arc\\index_of_xmlfiles\\*",   "read,write";
+    
+    //permission java.io.FilePermission
+   // "/home/yzhao/test_arc/index_of_xmlfiles/segments",   "read, write";
+   // "E:/test_arc/index_of_xmlfiles/segments",   "read, write";
+    
+   // permission java.io.FilePermission
+    //"/home/yzhao/test_arc/index_of_deletedrecords",   "read,write";
+};

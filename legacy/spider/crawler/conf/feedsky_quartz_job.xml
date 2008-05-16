@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quartz xmlns="http://www.opensymphony.com/quartz/JobSchedulingData"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        overwrite-existing-jobs="true">
+		<!-- distribute by feed state  -->
+     <job>
+        <job-detail>
+            <name>Feed_State_0_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>less than one times get success feed</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByStateQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedState</key>
+                    <value>0</value>
+                </entry>
+                <entry>
+                    <key>priorit</key>
+                    <value>5</value>
+                </entry>
+                <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_State_0_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_State_0_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>10 1/10 * * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+<!--
+        
+    <job>
+        <job-detail>
+            <name>Feed_State_1_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>less than one times get success feed</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByStateQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedState</key>
+                    <value>1</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_State_1_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_State_1_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>0 15 5 ? * MON</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+  --> 
+  
+     <job>
+        <job-detail>
+            <name>Feed_State_2_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>half of day times get success feed</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByStateQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedState</key>
+                    <value>2</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_State_2_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_State_2_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>13 35 16 * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+
+
+<!-- distibute by feed level guxiongjian add:Seconds Minutes Hours DayofMonth Month DayofWeek-->
+
+<job>
+        <job-detail>
+            <name>Feed_Level_5_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>send task by feed_level 20 minute</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByLevelQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedLevel</key>
+                    <value>5</value>
+                </entry>
+                <entry>
+                    <key>timeToLive</key>
+                    <value>0</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_Level_5_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_Level_5_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>10 19/20 * * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+    <job>
+        <job-detail>
+            <name>Feed_Level_4_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>send task by feed_level 40 minute</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByLevelQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedLevel</key>
+                    <value>4</value>
+                </entry>
+                <entry>
+                    <key>timeToLive</key>
+                    <value>0</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_Level_4_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_Level_4_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>0 15/30 * * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+        <job>
+        <job-detail>
+            <name>Feed_Level_3_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>send task by feed_level 60 minute</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByLevelQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedLevel</key>
+                    <value>3</value>
+                </entry>
+                <entry>
+                    <key>timeToLive</key>
+                    <value>0</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_Level_3_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_Level_3_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>10 40/45 * * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+    <job>
+        <job-detail>
+            <name>Feed_Level_2_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>send task by feed_level 2 hours</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByLevelQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedLevel</key>
+                    <value>2</value>
+                </entry>
+                <entry>
+                    <key>timeToLive</key>
+                    <value>0</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_Level_2_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_Level_2_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>30 45 0/1 * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+    <job>
+        <job-detail>
+            <name>Feed_Level_1_Job</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>send task by feed_level</description>
+            <job-class>com.feedsky.policy.quartz.job.DistributeByLevelQuartzJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>senderDestName</key>
+                    <value>queue_work_feedsky</value>
+                </entry>
+                <entry>
+                    <key>feedLevel</key>
+                    <value>1</value>
+                </entry>
+                 <entry>
+                    <key>saveBaseSendRawUrlPath</key>
+                    <value>/home/spider/crawler/saveSendRawUrlPath/</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>Feed_Level_1_Job-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>Feed_Level_1_Job</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>23 40 0/6 * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>   
+
+ <job>
+        <job-detail>
+            <name>cleanresult</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>cleanresult one day</description>
+            <job-class>com.feedsky.policy.quartz.job.CleanResultJob</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>day</key>
+                  	<value>7</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>cleanresult-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>cleanresult</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>20 8 1 * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+
+ <job>
+        <job-detail>
+            <name>updateTimes</name>
+            <group>CRAWLER_JOB_GROUP</group>
+            <description>updateTimes one day</description>
+            <job-class>com.feedsky.policy.quartz.job.UpdateTimesByDay</job-class>
+            <job-data-map allows-transient-data="true">
+               <entry>
+                    <key>numOfGroup</key>
+                  	<value>3000</value>
+                </entry>
+                <entry>
+                    <key>resultCode</key>
+                  	<value>200</value>
+                </entry>
+            </job-data-map>
+        </job-detail>
+        <trigger>
+            <cron>
+                <name>updateTimes-trigger</name>
+                <group>CRAWLER_TRIGGER_GROUP</group>
+                <job-name>updateTimes</job-name>
+                <job-group>CRAWLER_JOB_GROUP</job-group>
+                <cron-expression>15 27 16 * * ?</cron-expression>
+            </cron>
+        </trigger>
+    </job>
+</quartz>

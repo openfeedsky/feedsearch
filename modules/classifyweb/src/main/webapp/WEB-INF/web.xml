@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/j2ee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.4"
+		 xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+  
+  	<servlet>
+	 	<servlet-name>classifyweb</servlet-name>
+	 	<servlet-class>com.feedsky.web.classify.Classify</servlet-class>
+	    <init-param>
+	         <param-name>configPath</param-name>
+	         <param-value>conf/classify.properties</param-value>
+	    </init-param>
+	 	<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+	 	<servlet-name>classifyweb</servlet-name>
+	 	<url-pattern>/classify</url-pattern>
+	</servlet-mapping>
+</web-app>
