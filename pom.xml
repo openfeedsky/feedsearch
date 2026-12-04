@@ -5,13 +5,13 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.feedsky</groupId>
-  <artifactId>feedsky-search</artifactId>
+  <artifactId>feedsearch</artifactId>
   <version>1.0.0</version>
   <packaging>pom</packaging>
 
   <name>Feedsky 搜索平台（2006-2008 历史存档）</name>
   <description>Feed/Blog 搜索平台的完整工程集合：爬虫、消重、正文提取、分类、索引、检索与展示。</description>
-  <url>https://github.com/openfeedsky/feedsky-search</url>
+  <url>https://github.com/openfeedsky/feedsearch</url>
 
   <modules>
     <module>modules/domain</module>

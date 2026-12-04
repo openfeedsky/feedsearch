@@ -1,6 +1,6 @@
 # Feedsky 搜索平台（2006–2008 历史存档）
 
-[![build](https://github.com/openfeedsky/feedsky-search/actions/workflows/build.yml/badge.svg)](https://github.com/openfeedsky/feedsky-search/actions/workflows/build.yml)
+[![build](https://github.com/openfeedsky/feedsearch/actions/workflows/build.yml/badge.svg)](https://github.com/openfeedsky/feedsearch/actions/workflows/build.yml)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 一套 **Feed / Blog 垂直搜索引擎** 的工程集合。
@@ -24,8 +24,8 @@
 ## 0. 获取
 
 ```bash
-git clone https://github.com/openfeedsky/feedsky-search.git
-cd feedsky-search
+git clone https://github.com/openfeedsky/feedsearch.git
+cd feedsearch
 ./scripts/prepare-libs.sh && mvn clean package
 ```
 

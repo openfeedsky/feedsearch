@@ -6,7 +6,7 @@
 
   <parent>
     <groupId>com.feedsky</groupId>
-    <artifactId>feedsky-search</artifactId>
+    <artifactId>feedsearch</artifactId>
     <version>1.0.0</version>
     <relativePath>../../pom.xml</relativePath>
   </parent>
