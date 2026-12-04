@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>luceneindex</artifactId>
+  <packaging>jar</packaging>
+
+  <name>Lucene 索引与检索服务</name>
+  <description>文章/博客索引写入、合并、检索；含 ICE 接口与 RMI 检索客户端。</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>classify</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>domain</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>lucene-fork</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-beanutils</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-httpclient</artifactId>
+      <version>3.0.1</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-lang</artifactId>
+      <version>2.1</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-logging</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>crawler</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice-bdb</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>identifyblog</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jdom</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jms</artifactId>
+      <version>1.1</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>log4j</artifactId>
+      <version>1.2.13</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>seg</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>servlet-api</artifactId>
+      <version>1.0</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+</project>

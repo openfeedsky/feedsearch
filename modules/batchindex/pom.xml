@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>batchindex</artifactId>
+  <packaging>jar</packaging>
+
+  <name>批量建索引工具</name>
+  <description>从 BDB / MySQL 批量读取文章并灌入索引。</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>domain</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-lang</artifactId>
+      <version>2.1</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>crawler</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice-bdb</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>log4j</artifactId>
+      <version>1.2.13</version>
+    </dependency>
+  </dependencies>
+</project>

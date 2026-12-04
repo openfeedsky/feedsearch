@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>checkserver-jdbm</artifactId>
+  <packaging>jar</packaging>
+
+  <name>消重服务（JDBM 版）</name>
+  <description>基于 JDBM 的 key/value 消重服务，对外提供 ICE 接口。</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>concurrent</artifactId>
+      <version>1.3.4</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jdbm</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>log4j</artifactId>
+      <version>1.2.13</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>lucene-core</artifactId>
+      <version>2.1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>seg</artifactId>
+      <version>1.0</version>
+    </dependency>
+  </dependencies>
+</project>

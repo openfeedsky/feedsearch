@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>classify</artifactId>
+  <packaging>jar</packaging>
+
+  <name>文章自动分类（朴素贝叶斯）</name>
+  <description>中文文章分类：分词、关键词词典、朴素贝叶斯训练与在线分类。</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>domain</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>lucene-fork</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>commons-logging</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>crawler</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jdbm</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>je</artifactId>
+      <version>3.2.13</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jms</artifactId>
+      <version>1.1</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>junit</artifactId>
+      <version>1.0</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>log4j</artifactId>
+      <version>1.2.13</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>proxool</artifactId>
+      <version>0.8.3</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>seg</artifactId>
+      <version>1.0</version>
+    </dependency>
+  </dependencies>
+</project>

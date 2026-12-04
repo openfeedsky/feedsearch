@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>classifyweb</artifactId>
+  <packaging>war</packaging>
+
+  <name>分类 Web 应用</name>
+  <description>Servlet + JFreeChart 的分类结果展示站点。</description>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.feedsky</groupId>
+      <artifactId>classify</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jcommon</artifactId>
+      <version>0.9.6</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>jfreechart</artifactId>
+      <version>0.9.21</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>servlet-api</artifactId>
+      <version>1.0</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <finalName>classifyweb</finalName>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-war-plugin</artifactId>
+        <configuration>
+          <failOnMissingWebXml>false</failOnMissingWebXml>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

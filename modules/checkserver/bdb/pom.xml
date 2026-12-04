@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.feedsky</groupId>
+    <artifactId>feedsky-search</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../../../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>checkserver-bdb</artifactId>
+  <packaging>jar</packaging>
+
+  <name>消重服务（Berkeley DB 版）</name>
+  <description>基于 Berkeley DB 的 key/value 消重服务，对外提供 ICE 接口。</description>
+  <!-- 与 checkserver-jdbm 是同一服务的两种存储实现，二选一部署。 -->
+
+  <dependencies>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>ice</artifactId>
+      <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>je</artifactId>
+      <version>3.2.13</version>
+    </dependency>
+    <dependency>
+      <groupId>legacy.libs</groupId>
+      <artifactId>log4j</artifactId>
+      <version>1.2.13</version>
+    </dependency>
+  </dependencies>
+</project>

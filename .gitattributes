@@ -1,0 +1,42 @@
+# 统一换行：仓库内文本使用 LF（历史文件多为 CRLF，checkout 时按平台转换）
+* text=auto eol=lf
+
+# 脚本必须保持 LF，否则在 Linux/FreeBSD 上无法执行
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# ---- 二进制文件 ----
+*.jar binary
+*.war binary
+*.zip binary
+*.rar binary
+*.7z binary
+*.gz binary
+*.tar binary
+*.class binary
+*.pdf binary
+*.doc binary
+*.docx binary
+*.ppt binary
+*.xls binary
+*.vsd binary
+*.fla binary
+*.swf binary
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+
+# ---- 保持字节原样的历史文本 ----
+# 中文分词/IDF 词典是 GBK 编码，不能让 Git 做换行或编码转换
+data/dict/** -text
+docs/design/**/*.txt -text
+# 2007 年的 .properties 多为 GBK，且 java.util.Properties 按 ISO-8859-1 读取
+**/conf/** -text
+**/*.properties -text
+# legacy 下是当年部署的配置与 shell 脚本原文
+legacy/** -text
+
+# 生成的 Maven 文件仓库
+libs/repo/** -text

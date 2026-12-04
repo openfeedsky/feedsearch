@@ -1,0 +1,63 @@
+Feedsky 搜索平台（2006-2008 历史存档）
+Copyright 2006-2008 Feedsky / 原作者
+
+本产品包含由 Feedsky 开发的软件，以及若干第三方组件。
+
+This product includes software developed at Feedsky (http://www.feedsky.com/).
+
+--------------------------------------------------------------------------
+第三方组件声明
+--------------------------------------------------------------------------
+
+1) Apache Lucene 2.x（修改版分支）
+   - 位置：modules/lucene-fork/src/main/java/org/apache/lucene/
+   - 许可证：Apache License 2.0
+   - 说明：本仓库中的 Lucene 源码是 2006-2007 年为了中文分词而修改的分支
+           （新增 org.apache.lucene.analysis.cw、chinesesegmenter 等），
+           上游版权归 Apache Software Foundation 所有。
+   - 上游：https://lucene.apache.org/
+
+2) htmlparser（HTMLParser 1.x）
+   - 位置：modules/lucene-fork/src/main/java/org/htmlparser/
+   - 许可证：Common Public License 1.0（原始 htmlparser 项目）
+   - 说明：随 Lucene 分支一起被 vendored 的 HTML 解析器源码。
+
+3) ZeroC ICE 3.1.1
+   - 位置：libs/ice-1.0.jar（不随仓库提交）
+   - 许可证：GPL v2 或 ZeroC 商业许可（双许可）
+   - 说明：ICE slice 生成的存根代码位于各模块的 appice 包及 FeedCenter 包中。
+   - 上游：https://zeroc.com/
+
+4) Berkeley DB Java Edition 3.2.x
+   - 位置：libs/je-*.jar（不随仓库提交）
+   - 许可证：Sleepycat License
+   - 说明：消重服务与部分索引元数据的存储引擎。
+
+5) OpenJMS 0.7.7-alpha-3 / JMS 1.1 / mom4j
+   - 位置：libs/openjms-*.jar、libs/jms-1.1.jar、libs/mcc-1.0.jar（不随仓库提交）
+   - 许可证：OpenJMS 为 Apache 风格许可；JMS API 为 Sun/Oracle 规范许可。
+
+6) Weka 3.x
+   - 位置：libs/weka.jar（不随仓库提交）
+   - 许可证：GNU GPL v2
+
+7) JFreeChart 0.9.21 / JCommon 0.9.6
+   - 位置：classifyweb 依赖（不随仓库提交）
+   - 许可证：GNU LGPL
+
+8) Spring Framework 2.0、Hibernate 3.2、Quartz 1.5/1.6、c3p0、proxool、dom4j、
+   commons-*、log4j 1.2、xalan/xerces、rome 0.7、jdom、mysql-connector-java、
+   cojen、joda-time、oro、poi、ehcache 等
+   - 位置：`libs/MANIFEST.tsv` 中 `source` 为 `third-party` 的条目
+   - 许可证：各自原始许可证（Apache 2.0 / BSD / LGPL / MIT 等），详见对应 jar 的
+           META-INF 目录；这些二进制不随本仓库分发。
+
+9) 搜狗分类语料（SogouC）、分类训练数据集
+   - 未包含在本仓库中（体量大且另有许可约束）。
+
+--------------------------------------------------------------------------
+关于随仓库提交的词典数据
+--------------------------------------------------------------------------
+data/dict/ 下的中文词典（coreDict.txt、BigramDict.txt、IDFDict.txt 等）来自
+2006-2007 年使用的开源中文分词词典与自建 IDF 统计结果，仅作为历史数据保留。
+如其中包含第三方词典内容，请以原词典许可证为准。

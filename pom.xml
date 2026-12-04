@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.feedsky</groupId>
+  <artifactId>feedsky-search</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+
+  <name>Feedsky 搜索平台（2006-2008 历史存档）</name>
+  <description>Feed/Blog 搜索平台的完整工程集合：爬虫、消重、正文提取、分类、索引、检索与展示。</description>
+  <url>https://github.com/openfeedsky/feedsky-search</url>
+
+  <modules>
+    <module>modules/domain</module>
+    <module>modules/lucene-fork</module>
+    <module>modules/classify</module>
+    <module>modules/luceneindex</module>
+    <module>modules/indexserver</module>
+    <module>modules/batchindex</module>
+    <module>modules/checkserver</module>
+    <module>modules/htmlfilter</module>
+    <module>modules/mcc</module>
+    <module>modules/classifyweb</module>
+  </modules>
+
+  <!--
+    历史第三方依赖（je、Ice、Lucene、hibernate 2/3、weka ……）已不在 Maven Central，
+    由 scripts/prepare-libs.sh 生成本地文件仓库后从 libs/repo 解析。
+    详见 libs/README.md。
+  -->
+  <repositories>
+    <repository>
+      <id>legacy-libs</id>
+      <url>file://${maven.multiModuleProjectDirectory}/libs/repo</url>
+    </repository>
+  </repositories>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven.compiler.source>8</maven.compiler.source>
+    <maven.compiler.target>8</maven.compiler.target>
+    <maven.compiler.showDeprecation>false</maven.compiler.showDeprecation>
+    <maven.compiler.showWarnings>false</maven.compiler.showWarnings>
+  </properties>
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>3.11.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-jar-plugin</artifactId>
+          <version>3.3.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-war-plugin</artifactId>
+          <version>3.4.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>3.1.2</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+</project>
