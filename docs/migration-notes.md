@@ -78,6 +78,9 @@
 3. **测试类归位**：历史工程把 18 个 `*Test.java` / `test` 包下的类放在 `src/main/java`，
    统一移到 `src/test/java`（package 不变），这样 junit 可以是 test scope。
 4. **兼容性修复 2 处**（详见 [build-notes.md](build-notes.md)）。
+5. **作者标注补齐**（2026-12-04）：`classify` 模块原有 31 个文件带 `@author`，其余 32 个
+   （含 test）没有署名，按仓库所有者要求补上 `@author tongxiaojun`；改动只涉及注释，
+   编译结果不变。提交信息见 `chore(classify): 为 32 个未署名文件补充 @author tongxiaojun`。
 
 ## 5. 编码与换行
 
