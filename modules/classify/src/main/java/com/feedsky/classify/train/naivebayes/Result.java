@@ -1,5 +1,8 @@
 package com.feedsky.classify.train.naivebayes;
 
+/**
+ * @author tongxiaojun
+ */
 public class Result {
 	public Float score;
 	public String clazz;

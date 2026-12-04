@@ -11,6 +11,9 @@ import org.apache.lucene.store.Directory;
 import org.apache.lucene.store.FSDirectory;
 
 //将多个索引文件合并成为一个
+/**
+ * @author tongxiaojun
+ */
 public class IndexMerger {
 	private static Logger logger = Logger.getLogger(IndexMerger.class);
 	

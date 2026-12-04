@@ -22,6 +22,9 @@ import com.sleepycat.je.Database;
 import com.sleepycat.je.DatabaseException;
 
 
+/**
+ * @author tongxiaojun
+ */
 public class TrainBDBIndex {
 	private static Logger logger = Logger.getLogger(TrainBDBIndex.class);
 	private IndexWriter writer;

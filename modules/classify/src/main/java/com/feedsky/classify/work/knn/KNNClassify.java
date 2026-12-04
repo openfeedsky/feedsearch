@@ -23,6 +23,9 @@ import com.feedsky.classify.analyzer.CnAnalyzer;
 import com.lietu.seg.result.CnToken;
 import com.lietu.seg.result.Tagger;
 
+/**
+ * @author tongxiaojun
+ */
 public class KNNClassify {
 
 	public IndexReader reader;

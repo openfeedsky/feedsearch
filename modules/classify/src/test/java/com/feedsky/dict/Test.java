@@ -3,6 +3,9 @@ package com.feedsky.dict;
 import java.util.HashMap;
 import java.util.Iterator;
 
+/**
+ * @author tongxiaojun
+ */
 public class Test {
 
 	public static void main(String[] args){

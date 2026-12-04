@@ -13,6 +13,9 @@ import jdbm.helper.StringComparator;
 import org.apache.log4j.Logger;
 
 
+/**
+ * @author tongxiaojun
+ */
 public class IDFDict {
 	static Logger logger = Logger.getLogger(IDFDict.class);
     static String DATABASE = "IDFBase";

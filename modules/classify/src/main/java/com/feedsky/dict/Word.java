@@ -1,5 +1,8 @@
 package com.feedsky.dict;
 
+/**
+ * @author tongxiaojun
+ */
 public class Word {
 	public String keyword;
 	public int freq;

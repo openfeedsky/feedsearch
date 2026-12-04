@@ -19,6 +19,9 @@ import org.apache.lucene.store.FSDirectory;
 
 import com.feedsky.dict.KeywordClazz;
 
+/**
+ * @author tongxiaojun
+ */
 public class MMClassify {
 	
 	private static Logger logger = Logger.getLogger(MMClassify.class);

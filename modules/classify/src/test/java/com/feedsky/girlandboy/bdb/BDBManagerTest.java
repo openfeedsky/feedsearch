@@ -8,6 +8,9 @@ import com.feedsky.girlandboy.bdb.BDBManager.DataEntry;
 import com.feedsky.girlandboy.bdb.BDBManager.DbCursor;
 import com.sleepycat.je.DatabaseException;
 
+/**
+ * @author tongxiaojun
+ */
 public class BDBManagerTest extends TestCase {
 	private BDBManager dbManager;
 	@Override

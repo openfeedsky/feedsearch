@@ -16,6 +16,9 @@ import org.apache.lucene.search.BooleanClause.Occur;
 import com.feedsky.classify.work.naivebayes.KeyWordMap;
 import com.feedsky.dict.Word;
 
+/**
+ * @author tongxiaojun
+ */
 public class FindSimilarity {
 	private static Logger logger = Logger.getLogger(FindSimilarity.class);
 	private IndexSearcher searcher;

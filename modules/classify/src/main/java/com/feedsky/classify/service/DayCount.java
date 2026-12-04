@@ -3,6 +3,9 @@ package com.feedsky.classify.service;
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * @author tongxiaojun
+ */
 public class DayCount{
 	public Map dayMap = new HashMap();
 	public Map countMap = new HashMap();

@@ -3,6 +3,7 @@ package com.feedsky.classify.util;
 import org.apache.lucene.search.Similarity;
 /**
  * 计算分值
+ * @author tongxiaojun
  */
 public class MathUtil {
 

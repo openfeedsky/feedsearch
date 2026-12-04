@@ -15,6 +15,7 @@ import com.lietu.seg.result.PlaceFilter;
 
 /**
 * CnTokenizer Analyzer
+ * @author tongxiaojun
 */
 
 public class CnAnalyzer extends Analyzer {

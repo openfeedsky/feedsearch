@@ -13,6 +13,7 @@ import java.util.Date;
 
 /**
  * 所有数据访问对象DAO的父类
+ * @author tongxiaojun
  */
 public abstract class AbstractDAO {
     /** 日志对象 */

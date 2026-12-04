@@ -6,6 +6,9 @@ import java.io.FileInputStream;
 import com.feedsky.classify.train.naivebayes.ClazzResult;
 import com.feedsky.classify.util.FileUtil;
 
+/**
+ * @author tongxiaojun
+ */
 public class Test_back {
 	private static Classifyer1 c;
 	

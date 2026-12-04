@@ -11,6 +11,9 @@ import org.apache.log4j.Logger;
 import com.feedsky.classify.train.naivebayes.ClazzResult;
 import com.feedsky.classify.util.FileUtil;
 
+/**
+ * @author tongxiaojun
+ */
 public class Test {
 	private static Classifyer c;
 	private static Logger logger = Logger.getLogger(Test.class);

@@ -12,6 +12,9 @@ import org.apache.lucene.store.FSDirectory;
 
 import com.feedsky.classify.analyzer.CnAnalyzer;
 
+/**
+ * @author tongxiaojun
+ */
 public class Test {
 	public static void main(String[] args) {
 /*		String ns ="ns";

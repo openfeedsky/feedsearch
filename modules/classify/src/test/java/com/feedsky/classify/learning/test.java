@@ -1,5 +1,8 @@
 package com.feedsky.classify.learning;
 
+/**
+ * @author tongxiaojun
+ */
 public class test {
 	
 	public static void main(String[] args) {

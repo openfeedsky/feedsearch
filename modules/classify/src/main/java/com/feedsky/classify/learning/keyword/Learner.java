@@ -17,6 +17,9 @@ import com.feedsky.classify.learning.clazz.ClazzResults;
 import com.feedsky.classify.train.naivebayes.ClazzResult;
 import com.feedsky.classify.work.naivebayes.Classifyer1;
 
+/**
+ * @author tongxiaojun
+ */
 public class Learner {
 	private static Logger logger = Logger.getLogger(Learner.class);
 	private static String contentField="itemContent";

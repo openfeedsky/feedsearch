@@ -2,6 +2,9 @@ package com.feedsky.classify.train;
 
 import com.feedsky.classify.train.naivebayes.GeneratorDirectory;
 
+/**
+ * @author tongxiaojun
+ */
 public class Test {
 	private static String lietuDict = "D:\\projectsvn\\trunk\\classify\\dict";//猎兔的词典文件
 	private static String srcDir = "D:\\projectsvn\\trunk\\classify\\sogou\\SogouC\\ClassFile";//索引源目录

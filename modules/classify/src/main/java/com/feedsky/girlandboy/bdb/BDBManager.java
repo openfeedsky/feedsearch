@@ -16,6 +16,9 @@ import com.sleepycat.je.EnvironmentConfig;
 import com.sleepycat.je.LockMode;
 import com.sleepycat.je.OperationStatus;
 
+/**
+ * @author tongxiaojun
+ */
 public class BDBManager {
 	private static Logger logger = Logger.getLogger(BDBManager.class);
 	private  Environment myDbEnvironment;

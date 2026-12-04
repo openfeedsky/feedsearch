@@ -29,6 +29,7 @@ import org.apache.log4j.Logger;
 
 /**
  * 文件读/写工具类
+ * @author tongxiaojun
  */
 public class FileUtil {
 	/*log */

@@ -12,6 +12,9 @@ import com.feedsky.classify.learning.clazz.FindSimilarity;
 import com.feedsky.classify.learning.clazz.HitDoc;
 import com.feedsky.classify.work.naivebayes.KeyWordMap;
 
+/**
+ * @author tongxiaojun
+ */
 public class FindSimilarityTest extends TestCase {
 	private IndexSearcher searcher;
 	private FindSimilarity findSimilarity;

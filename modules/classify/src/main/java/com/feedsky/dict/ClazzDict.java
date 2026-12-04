@@ -19,6 +19,9 @@ import org.apache.log4j.Logger;
 
 import com.feedsky.classify.util.FileUtil;
 
+/**
+ * @author tongxiaojun
+ */
 public class ClazzDict {
 	static Logger logger = Logger.getLogger(IDFDict.class);
     static String DATABASE = "ClazzData";

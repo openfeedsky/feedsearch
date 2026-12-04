@@ -4,6 +4,9 @@ import java.util.ArrayList;
 
 import com.feedsky.classify.train.naivebayes.ClazzResult;
 
+/**
+ * @author tongxiaojun
+ */
 public class ClazzResults {
 	public String content;
 	public ArrayList<ClazzResult> clazzList;

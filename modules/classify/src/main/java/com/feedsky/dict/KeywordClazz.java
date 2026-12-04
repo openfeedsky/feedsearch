@@ -7,6 +7,7 @@ import com.feedsky.classify.train.naivebayes.ClazzResult;
 /**
  * 关键词是各个分类里的分值
  *
+ * @author tongxiaojun
  */
 public class KeywordClazz{
 	public HashMap resultMap = new HashMap();

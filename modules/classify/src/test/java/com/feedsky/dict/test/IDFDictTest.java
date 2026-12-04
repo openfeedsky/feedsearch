@@ -4,6 +4,9 @@ import junit.framework.TestCase;
 
 import com.feedsky.dict.DictException;
 import com.feedsky.dict.WordDicts;
+/**
+ * @author tongxiaojun
+ */
 public class IDFDictTest extends TestCase {
 
 	protected void setUp() throws Exception {

@@ -13,6 +13,9 @@ import com.lietu.seg.result.Tagger;
  * 分词后 保存为一个频率向量
  * 关键字集合，如果新添加的关键字原来集合有 那么数目+1。
  */
+/**
+ * @author tongxiaojun
+ */
 public class KeyWordMap{
 	private HashMap<String, Word> wordMap = new HashMap<String, Word>(); //保存 Word 对象 key=text,value=Word
 	public Clazz clazz; //保存有这个关键字列表分类信息
