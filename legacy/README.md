@@ -6,7 +6,6 @@
 
 ```
 legacy/
-├── mcc/                       # 消息中心服务端二进制 index_mcc（无源码）
 ├── spider/                    # 爬虫集群（无源码）
 │   ├── crawler/               #   RSS 抓取节点：conf（feedsky/csdn 两套）、bin 启动脚本
 │   ├── crawlernew/            #   抓取节点的新版本配置
@@ -21,7 +20,7 @@ legacy/
 | 子系统 | 现状 | 影响 |
 |--------|------|------|
 | `spider` | 仅有 `crawler-1.0.jar`、`icesrc-1.0.jar`、`srcstore-1.0.jar`、`nameserver.jar`、`iceburner-1.0.jar`（已按 md5 去重收进 `libs/`，标记为 `feedsky-prebuilt`） | 无法修改抓取策略，只能按配置运行历史 jar；`libs/MANIFEST.tsv` 记录了它们的原始路径 |
-| `mcc` 服务端 | 只有 32 位 Linux ELF 可执行文件 `index_mcc`（205 KB，md5 `9822a6ca...`），没有源码 | 客户端在 `modules/mcc`，服务端只能按二进制运行，需 32 位兼容库，见 [`mcc/README.md`](mcc/README.md) |
+| `mcc` 服务端 | 只有 32 位 Linux ELF 可执行文件 `index_mcc`（205 KB），没有源码；已放到客户端同目录 [`modules/mcc/index_mcc`](../../modules/mcc/index_mcc) | 服务端只能按二进制运行，需 32 位兼容库，见 [`modules/mcc/README.md`](../../modules/mcc/README.md) |
 | `search_system` | 无 jar、无源码；`modules/indexserver/examples` 里保留了 `SearchServerDemo`/`SearchClientDemo` 示例 | 检索前端需要按设计文档重写 |
 | `link_system`（pagerank/peoplerank） | 无源码，仅有设计文档与 slice 定义（见 `docs/architecture.md`） | — |
 | `store_system` / `monitor_system` / `ad_system` | 无源码 | — |

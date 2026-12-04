@@ -72,7 +72,7 @@ cd feedsky-search
 ├── modules/                 # 全部可构建模块（见下表）
 ├── data/                    # 共享词典（中文分词 / IDF）
 ├── docs/                    # 架构、设计、迁移与构建文档
-├── legacy/                  # 只有二进制、没有源码的子系统（MCC 服务端、爬虫配置、部署脚本）
+├── legacy/                  # 只有二进制、没有源码的子系统（爬虫配置、部署脚本）
 ├── libs/                    # 第三方 jar（不入库）+ MANIFEST + 文件仓库
 └── scripts/prepare-libs.sh  # 根据 MANIFEST 生成 libs/repo
 ```
@@ -168,7 +168,8 @@ java -cp "modules/indexserver/target/indexserver-1.0.0.jar:modules/indexserver/c
   `store_system`、`monitor_system`、`ad_system` 在拿到的 trunk 里 **没有源码**，只有
   部署用的 jar/配置；其中爬虫的配置与脚本保留在 [legacy/spider](legacy/spider)。
 * MCC 消息中心**服务端**只有一个 32 位 Linux 可执行文件 `index_mcc`（无源码），
-  保留在 [legacy/mcc](legacy/mcc)；客户端源码在 [modules/mcc](modules/mcc)。
+  放在 [modules/mcc/index_mcc](modules/mcc/index_mcc)，与客户端源码同目录；
+  运行方式见 [modules/mcc/README.md](modules/mcc/README.md)。
 * `com.feedsky.topicDT.db.Result` 等个别类在整棵源码树中都找不到（属于另一个已丢失的工程），
   相关代码已在原文件中被注释，不影响编译。
 * 原始代码按 Java 5 编译（class 版本 49）。为在 JDK 8/11 下构建做了两处最小修复，

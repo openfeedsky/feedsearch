@@ -7,6 +7,7 @@
 ```
 README.md
 conf/
+index_mcc
 pom.xml
 src/
 ```
@@ -44,7 +45,8 @@ mvn -o -pl modules/mcc -am package
 
 - 消息中心 MCC 的客户端实现，依赖 OpenJMS 0.7.7 与 `org.mom4j`（`libs/mcc-1.0.jar`）。
 - `indexserver`/`luceneindex` 中也有一份同名接口，构建时使用 `crawler-1.0.jar` 里的二进制版本，因此本模块编译不依赖其他模块。
-- 服务端（消息中心网关）没有源码，只有 32 位 Linux 可执行文件，见 [`legacy/mcc/index_mcc`](../../legacy/mcc/index_mcc) 与 [legacy/mcc/README.md](../../legacy/mcc/README.md)。
+- 服务端二进制 `index_mcc`（205158 字节，md5 `9822a6cafb30e8fddfb390334323a0a7`）就在本模块根目录：它是消息中心网关，**没有源码**，32 位 Linux ELF（`/lib/ld-linux.so.2`），Git 中保留了可执行位。
+- 运行 `index_mcc` 需要 32 位兼容库（`dpkg --add-architecture i386` + `apt-get install libc6:i386`），读取同目录或 `MCC_HOME` 下的 `ivrgw.ini`（即 `conf/ivrgw.ini`）。它监听内网端口，请只在隔离环境中运行。
 
 ---
 
