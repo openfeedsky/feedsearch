@@ -1,0 +1,40 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/search/rmi
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+SearcherWork.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+e0f55befaa7af51b8819a1f97bffae8c
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+SearchService.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+bffa318153d8f34c87a5b93c2226aae3
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

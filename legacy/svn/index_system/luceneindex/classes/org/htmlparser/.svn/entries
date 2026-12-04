@@ -1,0 +1,166 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/html/org/htmlparser
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+lexer
+dir
+
+http
+dir
+
+visitors
+dir
+
+Attribute.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+5444edd132ac5c7913d52e88fcaf6de8
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+beans
+dir
+
+Tag.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+b2716445913083331663f3600afc8ffa
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+sax
+dir
+
+NodeFactory.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+0c744a7d5dd8c2985030a2f51821d6d6
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+package.html
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+9ed4815da5411b5a9142d92635849e50
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+tags
+dir
+
+Remark.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+7bc1d18fcb3b2c017c1ee3f6d488820c
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Text.java
+file
+
+
+
+
+2007-08-21T01:21:48.000000Z
+29b8dae65e4e6d0ecde2371e0cb0ee24
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Node.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+52c65dada49502f18cbdd2647b927bb6
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+PrototypicalNodeFactory.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+07ec4242be6e3f1a62e42151e36d0c69
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+filters
+dir
+
+nodes
+dir
+
+NodeFilter.java
+file
+
+
+
+
+2007-08-21T01:21:46.000000Z
+d1a15beddde074fcbfc23f221cbfe1d4
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Parser.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+de65cecde9cf305b496779da09c05ecd
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+scanners
+dir
+
+util
+dir
+

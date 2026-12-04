@@ -1,0 +1,57 @@
+package com.feedsky.girlandboy;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class ReaderFile {
+	private ExecutorService pool;
+	private Outer outer;
+	
+	public void setOuter(Outer outer) {
+		this.outer = outer;
+	}
+
+	public void setPool(ExecutorService pool) {
+		this.pool = pool;
+	}
+
+	public static void main(String[] args) {
+		String dir = "D:/down/sinablog/blog.sina.com.cn";
+		String out = "D:/projectsvn/trunk/girlandboy/out/feedout.txt";
+		
+		ReaderFile reader = new ReaderFile();
+		
+		ExecutorService pool = Executors.newFixedThreadPool(20);
+		reader.setPool(pool);
+		
+		Outer outer = new Outer(out);
+		reader.setOuter(outer);
+		
+		reader.visitAllFilesAndIndex(new File(dir));
+		
+	}
+	
+	public void visitAllFilesAndIndex(File dir) {
+		if (dir.isDirectory()) {
+			String[] children = dir.list();
+			for (int i = 0; i < children.length; i++) {
+				visitAllFilesAndIndex(new File(dir, children[i]));
+			}
+		} else {
+			addToIndex(dir);
+
+		}
+	}
+
+	private void addToIndex(File file) {
+		SinaGirl girl = new SinaGirl();
+		girl.setFile(file);
+		girl.setOuter(outer);
+		
+		pool.execute(girl);
+	}
+
+}

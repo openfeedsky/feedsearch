@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser
+END
+Remark.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Remark.java
+END
+Attribute.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Attribute.java
+END
+Text.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Text.java
+END
+Node.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Node.java
+END
+PrototypicalNodeFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/PrototypicalNodeFactory.java
+END
+NodeFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/NodeFilter.java
+END
+Tag.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Tag.java
+END
+Parser.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/Parser.java
+END
+NodeFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/NodeFactory.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/package.html
+END

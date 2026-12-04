@@ -1,0 +1,40 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/work
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+IndexTaskThread.java
+file
+
+
+
+
+2007-10-11T06:43:38.000000Z
+df6c3a0441687e9209e71dddbe31e2ba
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+HttpMethodByUrl.java
+file
+
+
+
+
+2007-09-12T08:05:28.000000Z
+a17080336f7e43575136e7f10ce36017
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

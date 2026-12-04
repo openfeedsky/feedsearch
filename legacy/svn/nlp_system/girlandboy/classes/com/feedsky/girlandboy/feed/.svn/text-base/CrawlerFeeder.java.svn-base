@@ -1,0 +1,98 @@
+package com.feedsky.girlandboy.feed;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.UnsupportedEncodingException;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+import com.feedsky.girlandboy.Outer;
+import com.feedsky.girlandboy.bdb.BDBManager;
+
+public class CrawlerFeeder {
+	private ExecutorService pool = Executors.newFixedThreadPool(50); //Thread pool
+	private String blogFile; //ץȡ���б�
+	private String outDir; //�ļ�����б�
+	private String clazzFile;
+	public String bdbDir;
+	
+	public static void main(String[] args) {
+		String blogFile="D:/projectsvn/trunk/girlandboy/out/feedout6.txt";
+		String outDir ="D:/projectsvn/trunk/girlandboy/data/";
+		String clazzFile ="D:/projectsvn/trunk/girlandboy/data/feedout7clazz.txt";
+		CrawlerFeeder crawler = new CrawlerFeeder();
+		crawler.setBlogFile(blogFile);
+		crawler.setClazzFile(clazzFile);
+		crawler.setOutDir(outDir);
+		crawler.bdbDir = "bdb4";
+		crawler.getRss();
+	}
+	
+	public void getRss(){
+		try {
+			//��ȡ�ļ�
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream(blogFile),"gbk"));
+			HashSet set = new HashSet();
+			String line = null;
+			Outer outter = new Outer(clazzFile);
+			
+			BDBManager dbManager = new BDBManager();
+			dbManager.init(outDir+"/"+bdbDir);
+			
+			while((line= br.readLine())!=null){
+				set.add(line);
+			}
+			
+			Iterator it = set.iterator();
+			while(it.hasNext()){
+				String blog = (String)it.next();
+				String [] urlValues = blog.split("/");
+				String value = urlValues[urlValues.length-1];
+				String url ="http://blog.sina.com.cn/rss/"+value+".xml";
+				RssGetter getter = new RssGetter(url,outDir,outter,dbManager);
+				pool.execute(getter);
+				System.out.println(url);
+			}
+			
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+	public String getBlogFile() {
+		return blogFile;
+	}
+
+	public void setBlogFile(String blogFile) {
+		this.blogFile = blogFile;
+	}
+	
+	public ExecutorService getPool() {
+		return pool;
+	}
+
+	public void setPool(ExecutorService pool) {
+		this.pool = pool;
+	}
+
+	public String getOutDir() {
+		return outDir;
+	}
+
+	public void setOutDir(String outDir) {
+		this.outDir = outDir;
+	}
+
+	public String getClazzFile() {
+		return clazzFile;
+	}
+
+	public void setClazzFile(String clazzFile) {
+		this.clazzFile = clazzFile;
+	}
+}

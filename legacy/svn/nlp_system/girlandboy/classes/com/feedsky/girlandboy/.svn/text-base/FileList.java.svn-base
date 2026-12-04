@@ -1,0 +1,26 @@
+package com.feedsky.girlandboy;
+
+import java.io.File;
+import java.io.IOException;
+
+public class FileList {
+
+
+	public static void main(String[] args) throws IOException {
+		File dir = new File("D:/down/sinablog/blog.sina.com.cn");
+		String [] names = dir.list();
+		
+		String outFile = "D:/projectsvn/trunk/girlandboy/out/feedout5.txt";
+		Outer outer = new Outer(outFile);
+
+		
+		for (int i = 0; i < names.length; i++) {
+			String name = names[i].replaceAll(".primary", "");
+			System.out.println("http://blog.sina.com.cn/"+name);
+			outer.write("http://blog.sina.com.cn/"+name+"\n", "gbk");
+		}
+		
+
+	}
+
+}

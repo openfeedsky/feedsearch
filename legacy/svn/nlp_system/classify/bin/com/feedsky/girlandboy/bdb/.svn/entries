@@ -1,0 +1,52 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/girlandboy/bdb
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+BDBManager.java
+file
+
+
+
+
+2007-09-11T03:50:08.000000Z
+5f6557d5f590d76d91e5c81e73b3d203
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+BDBManagerTest.java
+file
+
+
+
+
+2007-09-11T03:50:08.000000Z
+302dfea0becce428af4bbb8a33833451
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+TrainBDBIndex.java
+file
+
+
+
+
+2007-09-11T07:29:10.000000Z
+c2a41189e8cb0e79700591ca4a736ad4
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

@@ -1,0 +1,87 @@
+package com.feedsky.girlandboy.clazz;
+
+public class Blogger{
+	private String name;
+	private String feed;
+	private float gValue;
+	private float bValue;
+	private String sex;
+	
+	public Blogger(String name, String feed, float value, float value2, String sex) {
+		super();
+		this.name = name;
+		this.feed = feed;
+		gValue = value;
+		bValue = value2;
+		this.sex = sex;
+	}
+	
+	public float getBValue() {
+		return bValue;
+	}
+	public void setBValue(float value) {
+		bValue = value;
+	}
+	public String getFeed() {
+		return feed;
+	}
+	public void setFeed(String feed) {
+		this.feed = feed;
+	}
+	public float getGValue() {
+		return gValue;
+	}
+	public void setGValue(float value) {
+		gValue = value;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getSex() {
+		return sex;
+	}
+	public void setSex(String sex) {
+		this.sex = sex;
+	}
+	
+
+	@Override
+	public String toString() {
+		return name ;//+" girl:"+gValue+" boy:"+bValue;
+	}
+
+	@Override
+	public int hashCode() {
+		final int PRIME = 31;
+		int result = 1;
+		result = PRIME * result + ((feed == null) ? 0 : feed.hashCode());
+		result = PRIME * result + ((name == null) ? 0 : name.hashCode());
+		return result;
+	}
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		final Blogger other = (Blogger) obj;
+		if (feed == null) {
+			if (other.feed != null)
+				return false;
+		} else if (!feed.equals(other.feed))
+			return false;
+		if (name == null) {
+			if (other.name != null)
+				return false;
+		} else if (!name.equals(other.name))
+			return false;
+		return true;
+	}
+
+}

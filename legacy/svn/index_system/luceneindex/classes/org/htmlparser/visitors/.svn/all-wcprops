@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors
+END
+HtmlPage.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/HtmlPage.java
+END
+NodeVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/NodeVisitor.java
+END
+ObjectFindingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/ObjectFindingVisitor.java
+END
+StringFindingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/StringFindingVisitor.java
+END
+UrlModifyingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/UrlModifyingVisitor.java
+END
+TagFindingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/TagFindingVisitor.java
+END
+LinkFindingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/LinkFindingVisitor.java
+END
+TextExtractingVisitor.java
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/TextExtractingVisitor.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/visitors/package.html
+END

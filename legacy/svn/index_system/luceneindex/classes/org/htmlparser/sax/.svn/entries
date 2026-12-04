@@ -1,0 +1,76 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/html/org/htmlparser/sax
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+Locator.java
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+8f8d3b33095540651d5161256e07d79b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+XMLReader.java
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+6445666476becd194d43fbec99071bc3
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Feedback.java
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+5567f1d7f4181c60551cf4ec4deeb936
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Attributes.java
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+2d4bed21cffc552677f96c4a67baa55c
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+package.html
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+ecce7d3981b432b996c4d3c74fa221a0
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans
+END
+NearSpansOrdered.java
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/NearSpansOrdered.java
+END
+SpanFirstQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanFirstQuery.java
+END
+SpanScorer.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanScorer.java
+END
+SpanTermQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanTermQuery.java
+END
+NearSpansUnordered.java
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/NearSpansUnordered.java
+END
+Spans.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/Spans.java
+END
+SpanQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanQuery.java
+END
+SpanNotQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanNotQuery.java
+END
+SpanOrQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanOrQuery.java
+END
+SpanWeight.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanWeight.java
+END
+SpanNearQuery.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/SpanNearQuery.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/search/spans/package.html
+END

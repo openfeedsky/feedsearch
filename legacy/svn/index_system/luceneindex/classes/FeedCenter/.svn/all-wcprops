@@ -1,0 +1,161 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter
+END
+FeedListHelper.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedListHelper.java
+END
+_FeedManagerDelM.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerDelM.java
+END
+Source.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/Source.java
+END
+FeedHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedHolder.java
+END
+_FeedManagerOperations.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerOperations.java
+END
+Feed.java
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/Feed.java
+END
+_FeedManagerDisp.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerDisp.java
+END
+FeedCenterError.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedCenterError.java
+END
+ErrorCodeHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/ErrorCodeHolder.java
+END
+_FeedManagerDel.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerDel.java
+END
+_FeedManagerOperationsNC.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerOperationsNC.java
+END
+ErrorCode.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/ErrorCode.java
+END
+FeedManagerPrxHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedManagerPrxHolder.java
+END
+_FeedManagerDelD.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/_FeedManagerDelD.java
+END
+FeedManagerPrxHelper.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedManagerPrxHelper.java
+END
+FeedManagerPrx.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedManagerPrx.java
+END
+PropertiesHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/PropertiesHolder.java
+END
+SourceListHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/SourceListHolder.java
+END
+PropertiesHelper.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/PropertiesHelper.java
+END
+FeedManagerHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedManagerHolder.java
+END
+SourceListHelper.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/SourceListHelper.java
+END
+UrlListHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/UrlListHolder.java
+END
+FeedListHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedListHolder.java
+END
+FeedManager.java
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/FeedManager.java
+END
+SourceHolder.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/SourceHolder.java
+END
+UrlListHelper.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/FeedCenter/UrlListHelper.java
+END

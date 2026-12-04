@@ -1,0 +1,64 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/domain
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+linkType.java
+file
+
+
+
+
+2007-09-05T03:47:52.000000Z
+37a69115e591306e9b319ead62354ce7
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+FeedHead.java
+file
+
+
+
+
+2007-09-05T06:51:54.000000Z
+ecd0947e77b3ffc612029b97e00de7c7
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+SrcFeed.java
+file
+
+
+
+
+2007-09-03T07:48:48.000000Z
+3a3a1633e73594a4cc20db09b96524e9
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Link.java
+file
+
+
+
+
+2007-09-05T03:49:46.000000Z
+418afba2607ac7ec2d51658eef71e9eb
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

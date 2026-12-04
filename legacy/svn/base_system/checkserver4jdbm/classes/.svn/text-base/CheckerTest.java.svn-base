@@ -1,0 +1,30 @@
+import com.feedsky.check.Checker;
+import com.feedsky.check.DataManagerException;
+
+
+public class CheckerTest {
+	
+	public static void main(String[] args) {
+		try {
+			Checker checker = new Checker();
+			checker.init("hello", "baby");
+			
+			for (int i = 0; i < 1; i++) {
+				boolean is1 = checker.check("hello",true);
+				boolean is2 = checker.check("hello baby",false);
+				boolean is3 = checker.check("hello baby",true);
+				boolean is4 = checker.check("hello baby",false);
+				System.out.println(is1+" "+is2+" "+is3+" "+is4);
+			}
+			
+			
+			
+		} catch (DataManagerException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+		
+	}
+
+}

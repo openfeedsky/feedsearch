@@ -1,0 +1,64 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/command
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+BaseIndexAndGeneratorDict.java
+file
+
+
+
+
+2007-07-11T10:11:40.000000Z
+89c45b778a3182b5a0f1f0de59780627
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Classifyer.java
+file
+
+
+
+
+2007-07-12T02:52:34.000000Z
+0b13b4693764f4682b165611b5eceb86
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+LearnerByType.java
+file
+
+
+
+
+2007-07-11T10:11:40.000000Z
+431ed22ce8f29a9bb5026af0e3920145
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+LearnerByKeyword.java
+file
+
+
+
+
+2007-07-11T10:11:40.000000Z
+505b7f63c439b852f116752e300d39d1
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

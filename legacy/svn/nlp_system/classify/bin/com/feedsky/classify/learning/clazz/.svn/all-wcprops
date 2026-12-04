@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz
+END
+reademe.txt
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/reademe.txt
+END
+ClazzResults.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/ClazzResults.java
+END
+FindSimilarity.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/FindSimilarity.java
+END
+Learner.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/Learner.java
+END
+LearnerCycle.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/LearnerCycle.java
+END
+HitDoc.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz/HitDoc.java
+END

@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain
+END
+IndexItem.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain/IndexItem.java
+END
+KeywordFrequency.java
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain/KeywordFrequency.java
+END
+IndexFeed.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain/IndexFeed.java
+END
+IndexFeed2.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain/IndexFeed2.java
+END

@@ -1,0 +1,88 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+AParameter.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+80d1e4c73c1669c3bd755db213699c16
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+SearchException.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+f94d5dcb0746442afc264df04d09a238
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Searchable.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+11480140eae41c80f363cb05c313839e
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Searcher.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+f28756e33fd7b720d1a449d1ea4c6833
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Indexer.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+5ccd978a0c098ebeff1ad7c9648a60f8
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Result.java
+file
+
+
+
+
+2007-08-31T07:19:40.000000Z
+661077f6b38c58d2fc975a15be2dafc4
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

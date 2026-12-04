@@ -1,0 +1,64 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/train/naivebayes
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+ClazzResult.java
+file
+
+
+
+
+2007-09-25T03:47:56.000000Z
+7f6f6775f5072a24e1fd9fd29be10ddb
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+MMClassify.java
+file
+
+
+
+
+2007-07-09T06:17:08.000000Z
+5415faff520c399037ef0c4e775f0b2e
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+GeneratorDirectory.java
+file
+
+
+
+
+2007-11-09T10:22:06.000000Z
+3b879bc9b9e12dc07ba65f4d39b85c6e
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Result.java
+file
+
+
+
+
+2007-07-09T07:13:12.000000Z
+d0d53b0b016b99ec68945f2d8d443db6
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

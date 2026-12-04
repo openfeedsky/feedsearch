@@ -15,6 +15,16 @@ legacy/
 └── deploy-scripts/            # 当年各服务的启动脚本（路径与类名已失效，仅作参考）
 ```
 
+## svn/：原始 SVN 元数据
+
+`legacy/svn/` 按原路径保存了 trunk 里全部 101 个 `.svn`（SVN 1.4 / format 8）与解析好的
+`entries.tsv`，用于证明「迁移时的提交时间与作者」从哪来：目录级 revision 688/752/754/758/787，
+时间 2008-03-26 ~ 2008-05-15，作者 `tongxiaojun`。
+
+其中 `text-base/*.svn-base` 有 68 个文件与现行源码不同，是**旧版本**，可以和 `modules/`
+下的文件直接 diff。详见 [`svn/README.md`](svn/README.md) 与
+[`../docs/svn-import.md`](../docs/svn-import.md)。
+
 ## 这些子系统缺什么
 
 | 子系统 | 现状 | 影响 |

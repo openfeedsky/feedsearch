@@ -1,0 +1,102 @@
+package com.feedsky.girlandboy.clazz;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.UnsupportedEncodingException;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+import com.feedsky.classify.work.naivebayes.Classifyer;
+import com.feedsky.girlandboy.Outer;
+
+public class WebCrawlerFeedClazzer {
+	private ExecutorService pool = Executors.newFixedThreadPool(5); //Thread pool
+	private String blogFile;
+	private String outDir; 
+	private Classifyer classifyer;
+	
+	private HashSet boySet = new HashSet();
+	private HashSet girlSet = new HashSet();
+	private HashSet errorSet =new HashSet();
+	
+	public void setBlogFile(String blogFile) {
+		this.blogFile = blogFile;
+	}
+
+	public void setOutDir(String outDir) {
+		this.outDir = outDir;
+	}
+	
+	public void setClassifyer(Classifyer classifyer){
+		this.classifyer = classifyer;
+	}
+
+	public static void main(String[] args) {
+		String blogFile="D:/projectsvn/trunk/girlandboy/feedsky/huati/blogger.txt";
+		String outDir ="F:/feedskywork/girlandboy/boyrss";
+		
+		WebCrawlerFeedClazzer crawler = new WebCrawlerFeedClazzer();
+		
+		//Classifyer c = new Classifyer("D:\\projectsvn\\trunk\\girlandboy\\data\\clazzfile.txt","D:\\projectsvn\\trunk\\girlandboy\\data\\code.txt","D:\\projectsvn\\trunk\\girlandboy\\dict");
+		//crawler.setClassifyer(c);
+		
+		crawler.setBlogFile(blogFile);
+		crawler.setOutDir(outDir);
+		crawler.getRss();
+	}
+	
+	public void getRss(){
+		Outer bOutter = new Outer("D:\\projectsvn\\trunk\\girlandboy\\feedsky\\huati\\boy2.txt");
+		Outer gOutter = new Outer("D:\\projectsvn\\trunk\\girlandboy\\feedsky\\huati\\girl2.txt");
+		Outer eOutter = new Outer("D:\\projectsvn\\trunk\\girlandboy\\feedsky\\huati\\error2.txt");
+		
+		try {
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream(blogFile),"utf-8"));
+			HashSet set = new HashSet();
+			String line = null;
+			
+			while((line= br.readLine())!=null){
+				set.add(line);
+			}
+			
+			Iterator it = set.iterator();
+			while(it.hasNext()){
+				String name = "";
+				String feed = "";
+				String value = (String)it.next();
+				try {
+					String [] values = value.split(" ");
+					name = values[0];
+					feed = values[1];
+				} catch (RuntimeException e) {
+					System.out.println("error: "+value);
+					errorSet.add(value);
+				}
+				
+				ClazzRssGetter getter = new ClazzRssGetter(name,feed,bOutter,gOutter,eOutter);
+				getter.setClassifyer(classifyer);
+				pool.execute(getter);
+				System.out.println(feed);
+			}
+			
+			
+	
+			
+		} catch (UnsupportedEncodingException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

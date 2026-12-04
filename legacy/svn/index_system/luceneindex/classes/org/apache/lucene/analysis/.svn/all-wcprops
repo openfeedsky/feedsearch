@@ -1,0 +1,143 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis
+END
+SimpleAnalyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/SimpleAnalyzer.java
+END
+PerFieldAnalyzerWrapper.java
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/PerFieldAnalyzerWrapper.java
+END
+WhitespaceAnalyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/WhitespaceAnalyzer.java
+END
+PorterStemmer.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/PorterStemmer.java
+END
+CharTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/CharTokenizer.java
+END
+PorterStemFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/PorterStemFilter.java
+END
+Tokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/Tokenizer.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/package.html
+END
+LowerCaseTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/LowerCaseTokenizer.java
+END
+KeywordTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/KeywordTokenizer.java
+END
+Token.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/Token.java
+END
+Analyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/Analyzer.java
+END
+TokenFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/TokenFilter.java
+END
+LengthFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/LengthFilter.java
+END
+ISOLatin1AccentFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/ISOLatin1AccentFilter.java
+END
+WhitespaceTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/WhitespaceTokenizer.java
+END
+LowerCaseFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/LowerCaseFilter.java
+END
+LetterTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/LetterTokenizer.java
+END
+KeywordAnalyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/KeywordAnalyzer.java
+END
+StopFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/StopFilter.java
+END
+StopAnalyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/StopAnalyzer.java
+END
+TokenStream.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/TokenStream.java
+END
+WordlistLoader.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/WordlistLoader.java
+END

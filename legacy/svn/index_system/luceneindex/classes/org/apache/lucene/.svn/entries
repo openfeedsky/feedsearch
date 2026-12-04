@@ -1,0 +1,67 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/org/apache/lucene
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+test
+dir
+
+htmlparser
+dir
+
+queryParser
+dir
+
+analysis
+dir
+
+search
+dir
+
+index
+dir
+
+LucenePackage.java
+file
+
+
+
+
+2007-06-11T02:20:42.000000Z
+442a9ea0f63cd17a3216eaaaa5444961
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+store
+dir
+
+util
+dir
+
+document
+dir
+
+package.html
+file
+
+
+
+
+2007-06-11T02:20:42.000000Z
+e594fb65457ef362ddd711e3934abfa6
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

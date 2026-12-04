@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/info
+END
+FeedInfoCreator.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/info/FeedInfoCreator.java
+END
+IceClientFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/info/IceClientFactory.java
+END
+ItemInfoCreator.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/info/ItemInfoCreator.java
+END

@@ -1,0 +1,50 @@
+package com.feedsky.girlandboy;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.InputStreamReader;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Iterator;
+
+public class FitleUrlMerger {
+	public static void main(String[] args) {
+		try {
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream("D:/projectsvn/trunk/girlandboy/out/feedout4.txt"),"utf-8"));
+			BufferedReader br2 = new BufferedReader(new InputStreamReader(new FileInputStream("D:/projectsvn/trunk/girlandboy/out/feedout3.txt"),"utf-8"));
+			String line = null;
+			HashMap map = new HashMap();
+			HashSet newSet = new HashSet();
+			
+			String outFile = "D:/projectsvn/trunk/girlandboy/out/feedout6.txt";
+			Outer outer = new Outer(outFile);
+
+			
+			while((line= br.readLine())!=null){
+				map.put(line,line);
+			}
+			
+			while((line= br2.readLine())!=null){
+				map.put(line,line);
+			}
+			
+			
+			BufferedReader newBr = new BufferedReader(new InputStreamReader(new FileInputStream("D:/projectsvn/trunk/girlandboy/out/feedout5.txt"),"utf-8"));
+			String newBlogger = null;
+			
+			while((newBlogger= newBr.readLine())!=null){
+				if(map.get(newBlogger)==null) newSet.add(newBlogger);
+			}
+			
+			Iterator it = newSet.iterator();
+			while(it.hasNext()){
+				String blog = (String)it.next();
+				outer.write(blog+"\n", "gbk");
+				System.out.println(outer.count);
+			}
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+}

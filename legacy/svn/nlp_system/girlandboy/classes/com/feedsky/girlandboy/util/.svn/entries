@@ -1,0 +1,76 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/util
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+FileIO.java
+file
+
+
+
+
+2007-09-07T08:56:04.000000Z
+6498831ae2a27e387d983d7a07fbaeca
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Messages.java
+file
+
+
+
+
+2007-09-07T02:09:36.000000Z
+e6cc4733ea4b622fa2d0afbfa308f6af
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+DES.java
+file
+
+
+
+
+2007-09-07T02:09:36.000000Z
+2bdd58edf60301f8541afb7314058d4d
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+SysProperties.java
+file
+
+
+
+
+2007-09-07T02:09:36.000000Z
+a8bece221cd8f45f6c115f7ba96d03a3
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Util.java
+file
+
+
+
+
+2007-09-07T02:09:38.000000Z
+acbdab0d87c234872c4a1bedeff0290e
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

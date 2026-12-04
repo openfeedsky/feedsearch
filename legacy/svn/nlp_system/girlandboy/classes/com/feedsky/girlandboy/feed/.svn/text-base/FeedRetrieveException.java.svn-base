@@ -1,0 +1,10 @@
+package com.feedsky.girlandboy.feed;
+
+public class FeedRetrieveException extends Exception {
+	public FeedRetrieveException() {
+	}
+
+	public FeedRetrieveException(String msg) {
+		super(msg);
+	}
+}

@@ -1,0 +1,88 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/org/apache/lucene/store/je
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+File.java
+file
+
+
+
+
+2007-06-11T02:20:40.000000Z
+df1cee0d0c3bf05eb31b299ffd0b6531
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+JEDirectory.java
+file
+
+
+
+
+2007-06-11T02:20:40.000000Z
+8866a4d02e8e461cfa063b6490ce75c7
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+JEIndexInput.java
+file
+
+
+
+
+2008-01-03T04:12:14.000000Z
+5c931d0acfe578d51fab98da24241425
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+JEIndexOutput.java
+file
+
+
+
+
+2007-06-11T02:20:40.000000Z
+10ccab19f792880748a63e3fa8b55dba
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+JELock.java
+file
+
+
+
+
+2007-06-11T02:20:40.000000Z
+942ae0ea924050c2e0677b16ee44360b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Block.java
+file
+
+
+
+
+2007-06-11T02:20:40.000000Z
+c0c8c4be2285499d2d30fa337a948921
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

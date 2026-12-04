@@ -1,0 +1,67 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/service
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+impl
+dir
+
+AbstractService.java
+file
+
+
+
+
+2007-07-13T07:44:24.000000Z
+66407faa77a5c9741dfcf33a027989c9
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+DayCount.java
+file
+
+
+
+
+2007-08-03T09:03:32.000000Z
+2a5bca06f270c6af1ea931ca1af4f919
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+ServiceFactory.java
+file
+
+
+
+
+2007-07-13T07:44:24.000000Z
+9960c2598bc67de4a4e8dc1f6565ce8e
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+ItemClassifyService.java
+file
+
+
+
+
+2007-08-03T09:03:32.000000Z
+1d2c9605672231587dd31051577e087a
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

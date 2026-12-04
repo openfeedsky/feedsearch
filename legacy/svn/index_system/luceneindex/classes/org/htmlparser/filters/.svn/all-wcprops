@@ -1,0 +1,101 @@
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters
+END
+HasAttributeFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/HasAttributeFilter.java
+END
+CssSelectorNodeFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/CssSelectorNodeFilter.java
+END
+NotFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/NotFilter.java
+END
+AndFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/AndFilter.java
+END
+IsEqualFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/IsEqualFilter.java
+END
+StringFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/StringFilter.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/package.html
+END
+RegexFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/RegexFilter.java
+END
+NodeClassFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/NodeClassFilter.java
+END
+TagNameFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/TagNameFilter.java
+END
+HasChildFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/HasChildFilter.java
+END
+OrFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/OrFilter.java
+END
+HasSiblingFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/HasSiblingFilter.java
+END
+LinkStringFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/LinkStringFilter.java
+END
+HasParentFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/HasParentFilter.java
+END
+LinkRegexFilter.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/filters/LinkRegexFilter.java
+END

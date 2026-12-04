@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/domain
+END
+linkType.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/domain/linkType.java
+END
+FeedHead.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/domain/FeedHead.java
+END
+SrcFeed.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/domain/SrcFeed.java
+END
+Link.java
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/domain/Link.java
+END

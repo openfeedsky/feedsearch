@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine
+END
+AParameter.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/AParameter.java
+END
+SearchException.java
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/SearchException.java
+END
+Searchable.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/Searchable.java
+END
+Searcher.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/Searcher.java
+END
+Indexer.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/Indexer.java
+END
+Result.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/com/feedsky/search/ensearch/engine/Result.java
+END

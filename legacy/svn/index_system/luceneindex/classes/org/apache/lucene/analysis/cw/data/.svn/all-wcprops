@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data
+END
+tnotname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/tnotname_u8.txt
+END
+sforeign_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/sforeign_u8.txt
+END
+ssurname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/ssurname_u8.txt
+END
+tforeign_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/tforeign_u8.txt
+END
+snumbers_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/snumbers_u8.txt
+END
+tsurname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/tsurname_u8.txt
+END
+tnumbers_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/tnumbers_u8.txt
+END
+snotname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cw/data/snotname_u8.txt
+END

@@ -1,0 +1,64 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/luceneindex/domain
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+IndexItem.java
+file
+
+
+
+
+2007-09-21T06:04:00.000000Z
+9f102d17dcd6891051ae1671d174f3ef
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+KeywordFrequency.java
+file
+
+
+
+
+2007-06-29T10:29:04.000000Z
+32f90a74c5a008fffc3c34c778f70ea7
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+IndexFeed.java
+file
+
+
+
+
+2007-09-17T07:19:06.000000Z
+bdbb4b6211ef31bf69d47100a1564740
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+IndexFeed2.java
+file
+
+
+
+
+2007-09-17T07:22:08.000000Z
+d2504e5ec868ae7e235994627437fbd7
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

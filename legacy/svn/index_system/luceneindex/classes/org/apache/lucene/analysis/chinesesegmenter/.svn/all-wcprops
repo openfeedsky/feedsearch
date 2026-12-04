@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter
+END
+LuceneIndexExample.java
+K 25
+svn:wc:ra_dav:version-url
+V 127
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/LuceneIndexExample.java
+END
+bothlexu8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/bothlexu8.txt
+END
+CJKTokenizer.java
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/CJKTokenizer.java
+END
+QueryRecords.java
+K 25
+svn:wc:ra_dav:version-url
+V 121
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/QueryRecords.java
+END
+ChineseSegmenter.java
+K 25
+svn:wc:ra_dav:version-url
+V 125
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/ChineseSegmenter.java
+END
+simplexu8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/simplexu8.txt
+END
+CJKAnalyzer.java
+K 25
+svn:wc:ra_dav:version-url
+V 120
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/CJKAnalyzer.java
+END
+tradlexu8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/tradlexu8.txt
+END

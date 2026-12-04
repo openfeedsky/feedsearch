@@ -1,0 +1,43 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/org/apache/lucene/test
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+Test.java
+file
+
+
+
+
+2007-06-11T02:20:26.000000Z
+5a7eb4f4e0c2b0767b2801e40778447f
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+TestIndex.java
+file
+
+
+
+
+2007-06-11T02:20:26.000000Z
+89fd18417ce237963c8f4f05304cb4b3
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+je
+dir
+

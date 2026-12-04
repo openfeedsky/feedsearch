@@ -1,0 +1,189 @@
+package com.feedsky.girlandboy.clazz;
+
+import java.io.IOException;
+import java.net.MalformedURLException;
+import java.net.URL;
+import java.util.HashSet;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import org.apache.log4j.Logger;
+import org.htmlparser.Node;
+import org.htmlparser.NodeFilter;
+import org.htmlparser.Parser;
+import org.htmlparser.util.NodeList;
+
+import com.feedsky.classify.train.naivebayes.Result;
+import com.feedsky.classify.work.naivebayes.Classifyer;
+import com.feedsky.girlandboy.Outer;
+import com.feedsky.girlandboy.Spider;
+import com.sun.syndication.feed.synd.SyndEntry;
+import com.sun.syndication.feed.synd.SyndFeed;
+import com.sun.syndication.io.FeedException;
+import com.sun.syndication.io.SyndFeedInput;
+import com.sun.syndication.io.XmlReader;
+
+public class ClazzRssGetter implements Runnable  {
+	private String rssPath;
+	private String dir;
+	private Classifyer classifyer;
+	private String name;
+	
+	private Outer bOutter;
+	private Outer gOutter;
+	private Outer eOutter;
+	
+	private static Logger logger = Logger.getLogger(ClazzRssGetter.class);
+	
+	public ClazzRssGetter(String name, String rssPath, Outer boutter, Outer goutter, Outer eoutter) {
+		super();
+		this.rssPath = rssPath;
+		this.name = name;
+		bOutter = boutter;
+		gOutter = goutter;
+		eOutter = eoutter;
+	}
+
+	public void run() {
+		try {
+			/*SyndFeed feed = getFeedFromUrl(rssPath);
+			if(feed==null) return;
+			List<SyndEntry> items = feed.getEntries();
+			int girl = 0;
+			int boy = 0;
+			for (int i = 0; i < items.size(); i++) {
+				SyndEntry entry = items.get(i);
+				String title = entry.getTitle();
+				String content = entry.getDescription().getValue();
+				content = Html2Text(content);
+				content = content.replaceAll("&#\\d+;", "");
+				String regex="[^a-zA-Z-\u4E00-\u9fa5]";
+				//String out = title.replaceAll(regex, "");
+				if(content!=null && !"".equals(content)){
+					Result result = classifyer.consider(content);
+					if(result.clazz.equals("girl")) {
+						girl++;
+					}else{
+						boy++;
+					}
+					//System.out.println(result.clazz + ":"+result.score);
+				} 
+				//if(content!=null && content.length()>200)FileIO.writeFile(content,dir+"/"+out+".txt");
+			}
+			//System.out.print("Get "+feed.getLink()+" success!");
+			System.out.print("My:");
+			*/
+			float girl = 0;
+			float boy = 0;
+			
+			try {
+				String line = getYodao(rssPath);
+				String [] values = line.split(" ");
+				boy = Float.valueOf(values[0].replace("%", ""));
+				girl = Float.valueOf(values[1].replace("%", ""));
+			} catch (Exception e) {
+				eOutter.write((name+" "+rssPath+"\n"),"gbk"); return;
+			}
+			
+			if(girl==0&&boy==0) {eOutter.write((name+" "+rssPath+"\n"),"gbk"); return;}
+			
+			
+			System.out.println(name+" "+rssPath);
+			float bValue = (float)boy/(boy+girl);
+			System.out.print(" boy:"+bValue);
+			
+			float gValue = (float)girl/(boy+girl);
+			System.out.println(" girl:"+gValue);
+			//String name, String feed, String gvalue, String bvalue, String sex
+			Blogger blogger = new Blogger(name,rssPath,gValue,bValue,null);
+			if(gValue>bValue){
+				blogger.setSex("girl");
+				gOutter.write(blogger.toString()+"\r","gbk");
+			}else if(gValue<bValue){
+				blogger.setSex("boy");
+				bOutter.write(blogger.toString()+"\r","gbk");
+			}else if(gValue==bValue){
+				blogger.setSex("girl");
+				gOutter.write(blogger.toString()+"\r","gbk");
+			}
+			
+			System.out.println(getYodao(rssPath));
+			System.out.println("-------------------------------");
+		} catch (Exception e) {
+			try {
+				eOutter.write((name+" "+rssPath+"\n"),"gbk");
+			} catch (IOException e1) {}
+			System.out.println("error: "+name+" url:"+rssPath);
+		}		
+		
+	}
+	
+	private SyndFeed getFeedFromUrl(String url) throws MalformedURLException,FeedException, IOException {
+		URL feedUrl = new URL(url);
+		if (logger.isDebugEnabled()) {
+			logger.debug("getFeedItemsDirect(Feed) - URL feedUrl=" + url);
+		}
+		SyndFeedInput input = new SyndFeedInput();
+		SyndFeed syndFeed = input.build(new XmlReader(feedUrl));
+		return syndFeed;
+	}
+
+	public static String Html2Text(String inputHtml) throws Exception {
+	        StringBuffer text = new StringBuffer();
+	        if(inputHtml==null|"".equals(inputHtml)){ 
+	        	return "";
+	        }
+	        Parser parser = Parser.createParser(inputHtml,null);
+	     
+	        NodeList nodes = parser.extractAllNodesThatMatch(new NodeFilter() {
+	            public boolean accept(Node node) {
+	                return true;
+	            }
+	        });
+	        
+	        if(nodes!=null){
+		        for (int i = 0; i < nodes.size(); i++) {
+		        	Node node = nodes.elementAt(i);
+		        	String nodeText=node.toPlainTextString();
+		        	String regex = "\\&.*\\;";
+			        //nodeText = nodeText.replaceAll(regex, " "); 
+			        text.append(nodeText);
+				}
+	        }
+	        
+	        
+	        
+	        return text.toString();
+	    }
+	
+	
+	public static String getYodao(String file){
+		String html = Spider.getStringByUrl("http://www.yodao.com/blogender/result2.jsp?url="+file);
+		Matcher mhtml = Pattern.compile("\\d+\\.\\d+%").matcher(html);
+		int count = 0;
+		String boy = null;
+		String girl = null;
+		while (mhtml.find()) {
+			if(count==0) boy = mhtml.group();
+			if(count ==1) girl= mhtml.group(); 
+			count++;
+		}
+		
+		String b = null;
+		if(boy!=null && girl!=null) b = (boy+" "+girl);
+		return b;
+	}	
+	
+	public void setClassifyer(Classifyer classifyer) {
+		this.classifyer = classifyer;
+	}
+
+	public static void main(String[] args) {
+		/*ClazzRssGetter getter = new ClazzRssGetter("baby","http://blog.sina.com.cn/rss/1416657153.xml","D:/projectsvn/trunk/girlandboy/rss");
+		Classifyer c = new Classifyer("D:\\projectsvn\\trunk\\girlandboy\\data\\clazzfile.txt","D:\\projectsvn\\trunk\\girlandboy\\data\\code.txt","D:\\projectsvn\\trunk\\girlandboy\\dict");
+		getter.setClassifyer(c);
+		getter.run();*/
+	}
+	
+}

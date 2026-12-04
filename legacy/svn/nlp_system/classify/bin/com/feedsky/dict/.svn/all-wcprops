@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict
+END
+ReadDict.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/ReadDict.java
+END
+Test.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/Test.java
+END
+WordDict.java
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/WordDict.java
+END
+DictException.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/DictException.java
+END
+WordDicts.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/WordDicts.java
+END
+Clazz.java
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/Clazz.java
+END
+IDFDict.java
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/IDFDict.java
+END
+ClazzDict.java
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/ClazzDict.java
+END
+KeywordClazz.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/KeywordClazz.java
+END
+Word.java
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/dict/Word.java
+END

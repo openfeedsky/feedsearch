@@ -1,0 +1,52 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/cn
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+ChineseAnalyzer.java
+file
+
+
+
+
+2007-06-11T02:20:30.000000Z
+1ade0158fe14e4fe36fc5dffe2be1a53
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+ChineseFilter.java
+file
+
+
+
+
+2007-06-11T02:20:30.000000Z
+66e9e437c3492169cfa7e9ffb4d7c700
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+ChineseTokenizer.java
+file
+
+
+
+
+2007-06-11T02:20:30.000000Z
+0105ee2e6c6062ed805c94712cfad99b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

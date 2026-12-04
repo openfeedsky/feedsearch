@@ -1,0 +1,55 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/dao
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+DBConnectionManager.java
+file
+
+
+
+
+2007-07-12T02:52:34.000000Z
+efea5e4816d6f844e5f491a392b8fe4d
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+ItemClassifyDAO.java
+file
+
+
+
+
+2007-08-03T09:03:32.000000Z
+a2a9cfeed1bb4a8baee655de7cc13538
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+impl
+dir
+
+AbstractDAO.java
+file
+
+
+
+
+2007-07-12T02:52:34.000000Z
+cc9e797ac7ecea256139d1974c03fef4
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

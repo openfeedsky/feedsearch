@@ -1,0 +1,83 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document
+END
+SetBasedFieldSelector.java
+K 25
+svn:wc:ra_dav:version-url
+V 113
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/SetBasedFieldSelector.java
+END
+DateField.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/DateField.java
+END
+MapFieldSelector.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/MapFieldSelector.java
+END
+Field.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/Field.java
+END
+FieldSelectorResult.java
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/FieldSelectorResult.java
+END
+FieldSelector.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/FieldSelector.java
+END
+AbstractField.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/AbstractField.java
+END
+Fieldable.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/Fieldable.java
+END
+NumberTools.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/NumberTools.java
+END
+LoadFirstFieldSelector.java
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/LoadFirstFieldSelector.java
+END
+DateTools.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/DateTools.java
+END
+Document.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/Document.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/document/package.html
+END

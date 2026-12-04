@@ -1,0 +1,159 @@
+package com.feedsky.girlandboy.feed;
+
+import java.io.IOException;
+import java.net.MalformedURLException;
+import java.net.URL;
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import org.apache.log4j.Logger;
+import org.htmlparser.Node;
+import org.htmlparser.NodeFilter;
+import org.htmlparser.Parser;
+import org.htmlparser.util.NodeList;
+
+import com.feedsky.girlandboy.Outer;
+import com.feedsky.girlandboy.Spider;
+import com.feedsky.girlandboy.bdb.BDBManager;
+import com.feedsky.girlandboy.util.FileIO;
+import com.sun.syndication.feed.synd.SyndEntry;
+import com.sun.syndication.feed.synd.SyndFeed;
+import com.sun.syndication.io.FeedException;
+import com.sun.syndication.io.SyndFeedInput;
+import com.sun.syndication.io.XmlReader;
+
+public class RssGetter implements Runnable  {
+	private String rssPath;
+	private String dir;
+	private Outer out;
+	private BDBManager dbManager;
+	private static Logger logger = Logger.getLogger(RssGetter.class);
+	
+	/**
+	 * @param rssPath rss·��
+	 * @param dir  ����ļ�·��
+	 */
+	public RssGetter(String rssPath,String dir,Outer out,BDBManager dbManager) {
+		super();
+		this.rssPath = rssPath;
+		this.dir =dir;
+		this.out = out;
+		this.dbManager = dbManager;
+	}
+
+	public void run() {
+		String yodao =getYodao(rssPath);
+		if(yodao == null || "".equals(yodao)) return;
+		String [] values = yodao.split(" ");
+		String boyValueTxt = values[0].replace("%", "");
+		String girlValueTxt = values[1].replace("%", "");
+		
+		float boyValue = 0f;
+		float girlValue =0f;
+		try {
+			 boyValue = Float.valueOf(boyValueTxt);
+			 girlValue = Float.valueOf(girlValueTxt);
+			out.write(rssPath+" boy:"+boyValue+" girl:"+girlValue+"\n", "gbk");
+			System.out.println("boy:"+boyValue+" girl:"+girlValue);
+		} catch (Exception e1) {return;}
+		
+		if(boyValue>60){
+			writerFeedToDisk(dbManager.boyDBName);
+		}else if(girlValue>60){
+			writerFeedToDisk(dbManager.girlDBName);
+		}
+		
+	}
+	
+	
+	private void writerFeedToDisk(String dbName){
+		try {
+			SyndFeed feed = getFeedFromUrl(rssPath);
+			if(feed==null) return;
+			
+			List<SyndEntry> items = feed.getEntries();
+			for (int i = 0; i < items.size(); i++) {
+				SyndEntry entry = items.get(i);
+				String title = entry.getTitle();
+				String content = entry.getDescription().getValue();
+				content = Html2Text(content);
+				content = content.replaceAll("&#\\d+;", "");
+				String regex="[^a-zA-Z-\u4E00-\u9fa5]";
+				String out = title.replaceAll(regex, "");
+				//if(content!=null && content.length()>200) FileIO.writeFile(content,dir+"/"+dbName+"/"+out+".txt");
+				if(content!=null && content.length()>200) dbManager.wirter(out, content, dbName, "gbk");
+			}
+			System.out.println("Get "+feed.getLink()+" success!");
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+	
+	
+	
+	private SyndFeed getFeedFromUrl(String url) throws MalformedURLException,FeedException, IOException {
+		URL feedUrl = new URL(url);
+		if (logger.isDebugEnabled()) {
+			logger.debug("getFeedItemsDirect(Feed) - URL feedUrl=" + url);
+		}
+		SyndFeedInput input = new SyndFeedInput();
+		SyndFeed syndFeed = input.build(new XmlReader(feedUrl));
+		return syndFeed;
+	}
+
+	public static String Html2Text(String inputHtml) throws Exception {
+	        StringBuffer text = new StringBuffer();
+	        if(inputHtml==null|"".equals(inputHtml)){ 
+	        	return "";
+	        }
+	        Parser parser = Parser.createParser(inputHtml,null);
+	     
+	        NodeList nodes = parser.extractAllNodesThatMatch(new NodeFilter() {
+	            public boolean accept(Node node) {
+	                return true;
+	            }
+	        });
+	        
+	        if(nodes!=null){
+		        for (int i = 0; i < nodes.size(); i++) {
+		        	Node node = nodes.elementAt(i);
+		        	String nodeText=node.toPlainTextString();
+		        	String regex = "\\&.*\\;";
+			        //nodeText = nodeText.replaceAll(regex, " "); 
+			        text.append(nodeText);
+				}
+	        }
+	        
+	        
+	        
+	        return text.toString();
+	    }
+	
+	public static String getYodao(String file){
+		String html = Spider.getStringByUrl("http://www.yodao.com/blogender/result2.jsp?url="+file);
+		Matcher mhtml = Pattern.compile("\\d+\\.\\d+%").matcher(html);
+		int count = 0;
+		String boy = null;
+		String girl = null;
+		while (mhtml.find()) {
+			if(count==0) boy = mhtml.group();
+			if(count ==1) girl= mhtml.group(); 
+			count++;
+		}
+		
+		String b = null;
+		if(boy!=null && girl!=null) b = (boy+" "+girl);
+		return b;
+}
+	
+	
+	public static void main(String[] args) {
+		Outer outter = new Outer("D:/projectsvn/trunk/girlandboy/out/feedclazz.txt");
+		BDBManager dbManager = new BDBManager();
+		dbManager.init("D:/projectsvn/trunk/girlandboy/data/bdb/");
+		RssGetter getter = new RssGetter("http://blog.sina.com.cn/rss/1241834381.xml","D:/projectsvn/trunk/girlandboy/out",outter,dbManager);
+		getter.run();
+	}
+	
+}

@@ -1,0 +1,88 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/learning/clazz
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+reademe.txt
+file
+
+
+
+
+2007-07-09T06:36:24.000000Z
+5b6d78bc4dd73841fcaec283e94f2441
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+ClazzResults.java
+file
+
+
+
+
+2007-07-09T09:20:00.000000Z
+09f72a52ca5656ef7204d9cd05e3252f
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+FindSimilarity.java
+file
+
+
+
+
+2007-07-09T07:41:04.000000Z
+4f7f428f299f7b2b7c0624024800926f
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Learner.java
+file
+
+
+
+
+2007-07-11T10:11:40.000000Z
+fab564fee4b068a90a28293afc53d60d
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+LearnerCycle.java
+file
+
+
+
+
+2007-07-11T10:11:40.000000Z
+53a0482b2cc5bf1be6c0fd679354f758
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+HitDoc.java
+file
+
+
+
+
+2007-07-09T09:34:10.000000Z
+8896cb78b7f2158c1eb68ce573203a1e
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

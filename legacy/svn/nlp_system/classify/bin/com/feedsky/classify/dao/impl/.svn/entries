@@ -1,0 +1,28 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify/dao/impl
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+ItemClassifyDAOImpl.java
+file
+
+
+
+
+2007-08-03T09:03:32.000000Z
+758e4c4dc7026e99e9888b6fdc2db82b
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

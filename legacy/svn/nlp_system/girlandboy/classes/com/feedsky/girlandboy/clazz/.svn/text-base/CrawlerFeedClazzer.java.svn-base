@@ -1,0 +1,87 @@
+package com.feedsky.girlandboy.clazz;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.UnsupportedEncodingException;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+import com.feedsky.classify.work.naivebayes.Classifyer;
+
+public class CrawlerFeedClazzer {
+	private ExecutorService pool = Executors.newFixedThreadPool(1); //Thread pool
+	private String blogFile; //ץȡ���б�
+	private String outDir; 
+	private Classifyer classifyer;
+
+	
+	public void setBlogFile(String blogFile) {
+		this.blogFile = blogFile;
+	}
+
+	public void setOutDir(String outDir) {
+		this.outDir = outDir;
+	}
+	
+	public void setClassifyer(Classifyer classifyer){
+		this.classifyer = classifyer;
+	}
+
+	public static void main(String[] args) {
+		String blogFile="F:/feedskywork/girlandboy/out/gril3.txt";
+		String outDir ="F:/feedskywork/girlandboy/boyrss";
+		
+		CrawlerFeedClazzer crawler = new CrawlerFeedClazzer();
+		
+		Classifyer c = new Classifyer("F:\\feedskywork\\girlandboy\\boyandgirl.txt","F:\\feedskywork\\girlandboy\\code.txt","F:\\feedskywork\\clazz\\dict");
+		crawler.setClassifyer(c);
+		
+		crawler.setBlogFile(blogFile);
+		crawler.setOutDir(outDir);
+		crawler.getRss();
+	}
+	
+	public void getRss(){
+		try {
+			//��ȡ�ļ�
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream(blogFile),"utf-8"));
+			HashSet set = new HashSet();
+			String line = null;
+			
+			while((line= br.readLine())!=null){
+				set.add(line);
+			}
+			
+			Iterator it = set.iterator();
+			while(it.hasNext()){
+				String blog = (String)it.next();
+				String[] values = blog.split(" ");
+				
+				String url = values[0];
+				String [] urlValues = url.split("/");
+				String value = urlValues[urlValues.length-1];
+				url ="http://blog.sina.com.cn/rss/"+value+".xml";
+				ClazzRssGetter getter = new ClazzRssGetter("sina",url,outDir);
+				getter.setClassifyer(classifyer);
+				pool.execute(getter);
+				System.out.println(url);
+			}
+			
+		} catch (UnsupportedEncodingException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

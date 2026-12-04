@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data
+END
+tnotname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/tnotname_u8.txt
+END
+sforeign_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/sforeign_u8.txt
+END
+ssurname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/ssurname_u8.txt
+END
+tforeign_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/tforeign_u8.txt
+END
+snumbers_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/snumbers_u8.txt
+END
+tsurname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/tsurname_u8.txt
+END
+tnumbers_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/tnumbers_u8.txt
+END
+snotname_u8.txt
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/analysis/chinesesegmenter/data/snotname_u8.txt
+END

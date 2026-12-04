@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners
+END
+TagScanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/TagScanner.java
+END
+JspScanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/JspScanner.java
+END
+CompositeTagScanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/CompositeTagScanner.java
+END
+Scanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/Scanner.java
+END
+ScriptDecoder.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/ScriptDecoder.java
+END
+StyleScanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/StyleScanner.java
+END
+ScriptScanner.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/ScriptScanner.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/scanners/package.html
+END

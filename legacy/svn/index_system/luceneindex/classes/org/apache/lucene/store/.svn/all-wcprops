@@ -1,0 +1,113 @@
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store
+END
+RAMDirectory.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/RAMDirectory.java
+END
+Directory.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/Directory.java
+END
+SingleInstanceLockFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/SingleInstanceLockFactory.java
+END
+RAMInputStream.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/RAMInputStream.java
+END
+RAMOutputStream.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/RAMOutputStream.java
+END
+NoLockFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/NoLockFactory.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/package.html
+END
+RAMFile.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/RAMFile.java
+END
+MMapDirectory.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/MMapDirectory.java
+END
+NativeFSLockFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/NativeFSLockFactory.java
+END
+LockFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/LockFactory.java
+END
+SimpleFSLockFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/SimpleFSLockFactory.java
+END
+IndexInput.java
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/IndexInput.java
+END
+Lock.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/Lock.java
+END
+IndexOutput.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/IndexOutput.java
+END
+BufferedIndexInput.java
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/BufferedIndexInput.java
+END
+BufferedIndexOutput.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/BufferedIndexOutput.java
+END
+FSDirectory.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/src/org/apache/lucene/store/FSDirectory.java
+END

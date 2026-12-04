@@ -1,0 +1,28 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/src/com/feedsky/rss
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+RssReader.java
+file
+
+
+
+
+2007-09-05T08:27:08.000000Z
+72317a575001ef3814ae323bcfe1bf4b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

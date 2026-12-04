@@ -1,0 +1,10 @@
+
+## log4j config file ##
+log4j.Configuration=D:\\projectsvn\\trunk\\classify\\conf\\log4j.properties
+dictDir=D:\\projectsvn\\trunk\\classify\\dict
+sogouDir=D:\\projectsvn\\trunk\\classify\\sogouindex
+newClazzFile=D:\\projectsvn\\trunk\\classify\\newclazz.txt
+codeFile=D:\\projectsvn\\trunk\\classify\\sogou\\code.txt
+
+resultIndexDir=D:\\projectsvn\\trunk\\classify\\newindex
+

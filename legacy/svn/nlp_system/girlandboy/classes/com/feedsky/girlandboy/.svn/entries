@@ -1,0 +1,148 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+ReaderFile.java
+file
+
+
+
+
+2007-09-11T02:54:52.000000Z
+27a3935c533d1b3dc231e6f9dce7d200
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+clazz
+dir
+
+feed
+dir
+
+Fitle.java
+file
+
+
+
+
+2007-09-11T03:43:34.000000Z
+bd2d9aae9bda21fb0492685c6182fb92
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+HtmlRex.java
+file
+
+
+
+
+2007-09-07T10:46:36.000000Z
+02a6150c5c614862ff9f71cb22eaacfd
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+FitleUrl.java
+file
+
+
+
+
+2007-09-11T03:19:18.000000Z
+60cbd5c5e86d92ec2cbae980a3561985
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+Spider.java
+file
+
+
+
+
+2007-09-13T06:48:12.000000Z
+7096ed97dde01a57d1d780c1b026ffde
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+bdb
+dir
+
+BdbTest.java
+file
+
+
+
+
+2007-09-08T11:17:02.000000Z
+1278212dc2fb9c748c57990339f0db40
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+FitleUrlMerger.java
+file
+
+
+
+
+2007-09-11T07:04:30.000000Z
+c6aa3ede62116547c6eb47fe720bb636
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+SinaGirl.java
+file
+
+
+
+
+2007-09-07T22:51:44.000000Z
+4390f50dc7c5599084bee5b6a04d711c
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+FileList.java
+file
+
+
+
+
+2007-09-11T07:00:04.000000Z
+67b2cd80c25785825fb8da00cea62c00
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+util
+dir
+
+Outer.java
+file
+
+
+
+
+2007-09-07T22:17:08.000000Z
+99951326fa69a6c434107b292ab52c13
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

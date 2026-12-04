@@ -72,7 +72,7 @@ cd feedsky-search
 ├── modules/                 # 全部可构建模块（见下表）
 ├── data/                    # 共享词典（中文分词 / IDF）
 ├── docs/                    # 架构、设计、迁移与构建文档
-├── legacy/                  # 只有二进制、没有源码的子系统（爬虫配置、部署脚本）
+├── legacy/                  # 无源码子系统的配置/脚本 + 原始 .svn 元数据（日志证据）
 ├── libs/                    # 第三方 jar（不入库）+ MANIFEST + 文件仓库
 └── scripts/prepare-libs.sh  # 根据 MANIFEST 生成 libs/repo
 ```
@@ -185,6 +185,7 @@ java -cp "modules/indexserver/target/indexserver-1.0.0.jar:modules/indexserver/c
 * [docs/migration-notes.md](docs/migration-notes.md) — SVN → Git 的目录映射与清理明细
 * [docs/build-notes.md](docs/build-notes.md) — 构建说明、兼容性修改、依赖清单
 * [docs/original-readme.md](docs/original-readme.md) — 原始 `readme.txt`
+* [legacy/svn/](legacy/svn/) — 101 个原始 SVN 工作副本与 `entries.tsv`（提交时间/作者证据）
 
 ## 9. 许可证与第三方声明
 

@@ -1,0 +1,64 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/clazz
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+Blogger.java
+file
+
+
+
+
+2007-09-20T08:19:16.000000Z
+089748b3fb8fe89cd42d3ed75450ca2b
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+ClazzRssGetter.java
+file
+
+
+
+
+2007-09-20T09:08:42.000000Z
+d276666b5f3b1aa6b146a92d0a1b49e1
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+WebCrawlerFeedClazzer.java
+file
+
+
+
+
+2007-09-20T09:08:54.000000Z
+2678a4e08c8dc63a865434d72319ca88
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+CrawlerFeedClazzer.java
+file
+
+
+
+
+2007-09-20T07:11:10.000000Z
+334f380097d1ed1fb60bbdb202fc2d50
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+

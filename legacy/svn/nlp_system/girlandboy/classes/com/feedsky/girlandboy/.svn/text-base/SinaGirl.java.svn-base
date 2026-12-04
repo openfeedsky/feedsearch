@@ -1,0 +1,78 @@
+package com.feedsky.girlandboy;
+
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.InputStreamReader;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class SinaGirl implements Runnable{
+	private File file;
+	private Outer outer;
+	
+	
+	public void setFile(File file) {
+		this.file = file;
+	}
+
+
+	public void setOuter(Outer outer) {
+		this.outer = outer;
+	}
+
+
+	public void run() {
+		try {
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream(file),"utf-8"));
+			String line = null;
+			StringBuffer sb = new StringBuffer();
+			
+			while((line= br.readLine())!=null){
+				sb.append(line);
+			}
+			Matcher m = Pattern.compile("(http://blog.sina.com.cn/\\w{4,})|(http://blog.sina.com.cn/u/[\\d]{10})").matcher(sb.toString());
+			while (m.find()) {
+				/*String html = Spider.getStringByUrl("http://www.yodao.com/blogender/result2.jsp?url="+m.group());
+				Matcher mhtml = Pattern.compile("\\d+\\.\\d+%").matcher(html);
+				int count = 0;
+				String boy = null;
+				String girl = null;
+				while (mhtml.find()) {
+					if(count==0) boy = mhtml.group();
+					if(count ==1) girl= mhtml.group(); 
+					count++;
+				}
+				String b = null;
+				if(boy!=null) b = (m.group()+" boy:"+boy+" girl:"+girl +"\n");
+				System.out.println(b);*/
+				//outer.write(b,"utf-8");
+				System.out.println(m.group() + " "+outer.count);
+				outer.write(m.group()+"\n","utf-8");
+			}
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
+	}
+	
+	public static String getYodao(String file){
+				String html = Spider.getStringByUrl("http://www.yodao.com/blogender/result2.jsp?url="+file);
+				Matcher mhtml = Pattern.compile("\\d+\\.\\d+%").matcher(html);
+				int count = 0;
+				String boy = null;
+				String girl = null;
+				while (mhtml.find()) {
+					if(count==0) boy = mhtml.group();
+					if(count ==1) girl= mhtml.group(); 
+					count++;
+				}
+				
+				String b = null;
+				if(boy!=null && girl!=null) b = (boy+" "+girl);
+				return b;
+	}
+
+}
+

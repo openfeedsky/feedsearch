@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/search/!svn/ver/688/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/feed
+END
+RssGetter.java
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/688/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/feed/RssGetter.java
+END
+FeedRetrieveException.java
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/svn/search/!svn/ver/688/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/feed/FeedRetrieveException.java
+END
+WebCrawlerFeeder.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/688/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/feed/WebCrawlerFeeder.java
+END
+CrawlerFeeder.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/688/trunk/nlp_system/girlandboy/src/com/feedsky/girlandboy/feed/CrawlerFeeder.java
+END

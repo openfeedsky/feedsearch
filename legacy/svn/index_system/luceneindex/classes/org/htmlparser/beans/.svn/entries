@@ -1,0 +1,103 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/html/org/htmlparser/beans
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+HTMLTextBean.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+f52f5d822b2cc6bbb5e21aac30f5e85b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+LinkBean.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+3898c4a9770a3163af1dcb73465c6ecd
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+images
+dir
+
+HTMLLinkBean.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+2fd09a90334972a77aadd61c81923df6
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+FilterBean.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+dea9bb759f9bffef6dd27d604392bce5
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+BeanyBaby.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+ae0d6ecd71ddbf73ead668b60d1462a9
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+StringBean.java
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+e7043240ba46360fee55b460e7876772
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+BeanyBaby.form
+file
+
+
+
+
+2007-08-21T01:19:30.000000Z
+a58e4285c450851246572d9de4e50707
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

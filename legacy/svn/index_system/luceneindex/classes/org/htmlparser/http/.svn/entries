@@ -1,0 +1,76 @@
+8
+
+dir
+787
+https://192.168.40.3/svn/search/trunk/index_system/luceneindex/html/org/htmlparser/http
+https://192.168.40.3/svn/search
+
+
+
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+ConnectionMonitor.java
+file
+
+
+
+
+2007-08-21T01:21:48.000000Z
+ee57dc9f6601956342962e0b1278e061
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+HttpHeader.java
+file
+
+
+
+
+2007-08-21T01:19:32.000000Z
+ea15b9c68398b09e5e91834cc2c50e78
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+Cookie.java
+file
+
+
+
+
+2007-08-21T01:21:48.000000Z
+e3b9e056213b6e6ac99fe6cc2af085b9
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+ConnectionManager.java
+file
+
+
+
+
+2007-08-21T01:21:48.000000Z
+d0dde14017bbefdecf467a3dad2f722b
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+
+package.html
+file
+
+
+
+
+2007-08-21T01:21:48.000000Z
+d9930c95762999216e427515859b302f
+2008-05-15T08:14:22.701368Z
+787
+tongxiaojun
+

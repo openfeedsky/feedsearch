@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer
+END
+Lexer.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/Lexer.java
+END
+PageAttribute.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/PageAttribute.java
+END
+Source.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/Source.java
+END
+PageIndex.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/PageIndex.java
+END
+StringSource.java
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/StringSource.java
+END
+Stream.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/Stream.java
+END
+InputStreamSource.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/InputStreamSource.java
+END
+Page.java
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/Page.java
+END
+Cursor.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/Cursor.java
+END
+package.html
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/lexer/package.html
+END

@@ -1,0 +1,13 @@
+package com.feedsky.girlandboy;
+
+public class HtmlRex {
+
+	public static void main(String[] args) {
+		String title = "&#500;bbb";
+		String regex="[^a-zA-Z-\u4E00-\u9fa5]|(^&#\\d+;$)";
+		String out = title.replaceAll(regex, "v");
+		System.out.println(out);
+
+	}
+
+}

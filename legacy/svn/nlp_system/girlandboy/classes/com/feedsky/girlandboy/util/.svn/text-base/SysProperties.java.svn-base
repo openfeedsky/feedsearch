@@ -1,0 +1,51 @@
+package com.feedsky.girlandboy.util;
+
+import java.util.Properties;
+import java.io.InputStream;
+import java.io.FileInputStream;
+import java.io.*;
+
+/**
+ * <p>Title: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò¹ï¿½ï¿½ï¿½ï¿½ï¿?</p>
+ *
+ * <p>Description: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò¹ï¿½ï¿½ï¿½ï¿½ï¿?</p>
+ *
+ * <p>Copyright: Copyright (c) 2004</p>
+ *
+ * <p>Company: ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½[LAOER.COM/TIANYISOFT.NET]</p>
+ *
+ * @author ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½(Laoer)
+ * @version 1.0
+ */
+public class SysProperties {
+
+  private Properties props = new Properties();
+
+  public SysProperties() {
+    InputStream infile;
+    String filePath = System.getProperty("sysProperties", "/sysinfo.properties");
+    try {
+      if (filePath != null && !filePath.equals("/sysinfo.properties")) {
+        infile = new FileInputStream(filePath);
+      }
+      else {
+        infile = getClass().getResourceAsStream(filePath);
+      }
+      props.load(infile);
+      infile.close();
+    }
+    catch (FileNotFoundException ex) {
+    }
+    catch (IOException ex) {
+    }
+  }
+
+  public String getProperty(String key) {
+    return this.props.getProperty(key);
+  }
+
+  public String getProperty(String key, String defaultValue) {
+    return this.props.getProperty(key, defaultValue);
+  }
+
+}

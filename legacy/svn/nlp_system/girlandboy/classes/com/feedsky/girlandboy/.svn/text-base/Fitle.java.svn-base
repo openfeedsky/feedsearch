@@ -1,0 +1,56 @@
+package com.feedsky.girlandboy;
+
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.InputStreamReader;
+import java.util.HashSet;
+import java.util.Iterator;
+
+public class Fitle {
+	public static void main(String[] args) {
+		try {
+			BufferedReader br = new BufferedReader(new InputStreamReader(new FileInputStream("D:/projectsvn/trunk/girlandboy/data/feedout4clazz.txt"),"utf-8"));
+			String line = null;
+			StringBuffer sb = new StringBuffer();
+			HashSet set = new HashSet();
+			
+			String girlOut = "D:/projectsvn/trunk/girlandboy/data/gril.txt";
+			Outer girlOuter = new Outer(girlOut);
+			
+			String boyOut = "D:/projectsvn/trunk/girlandboy/data/boy.txt";
+			Outer boyOuter = new Outer(boyOut);
+			
+			String boyorgirl = "D:/projectsvn/trunk/girlandboy/data/boyorgirl.txt";
+			Outer bog= new Outer(boyorgirl);
+			
+			while((line= br.readLine())!=null){
+				set.add(line);
+			}
+			
+			Iterator it = set.iterator();
+			while(it.hasNext()){
+				String blog = (String)it.next();
+				String[] values = blog.split(" ");
+				
+				String boy = values[1];
+				String[] boyValues = boy.split(":");
+				float boyValue = Float.valueOf(boyValues[1].replace("%", ""));
+				
+				String girl = values[2];
+				String[] girlValues = girl.split(":");
+				float girlValue = Float.valueOf(girlValues[1].replace("%", ""));
+				
+				if(girlValue>70){
+					girlOuter.write(blog+"\n", "utf-8");
+				}else if(boyValue>70){
+					boyOuter.write(blog+"\n", "utf-8");
+				}else {
+					bog.write(blog+"\n", "utf-8");
+				}
+			}
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+}

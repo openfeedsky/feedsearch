@@ -1,0 +1,49 @@
+8
+
+dir
+688
+https://192.168.40.3/svn/search/trunk/nlp_system/classify/src/com/feedsky/classify
+https://192.168.40.3/svn/search
+
+
+
+2008-03-26T11:48:22.362145Z
+688
+tongxiaojun
+
+
+svn:special svn:externals svn:needs-lock
+
+learning
+dir
+
+service
+dir
+
+task
+dir
+
+work
+dir
+
+dao
+dir
+
+analyzer
+dir
+
+listener
+dir
+
+domain
+dir
+
+train
+dir
+
+util
+dir
+
+command
+dir
+

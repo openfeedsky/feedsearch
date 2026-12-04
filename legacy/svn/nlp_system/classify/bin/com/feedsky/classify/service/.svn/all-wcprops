@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/service
+END
+AbstractService.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/service/AbstractService.java
+END
+DayCount.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/service/DayCount.java
+END
+ServiceFactory.java
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/service/ServiceFactory.java
+END
+ItemClassifyService.java
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/service/ItemClassifyService.java
+END

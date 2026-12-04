@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/keyword
+END
+learning
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/keyword/learning
+END
+ResultIndex.java
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/keyword/ResultIndex.java
+END
+Learner.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/keyword/Learner.java
+END
+HitDoc.java
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/learning/keyword/HitDoc.java
+END

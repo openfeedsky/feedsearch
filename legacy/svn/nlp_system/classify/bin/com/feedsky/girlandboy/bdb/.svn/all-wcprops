@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/girlandboy/bdb
+END
+BDBManager.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/girlandboy/bdb/BDBManager.java
+END
+BDBManagerTest.java
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/girlandboy/bdb/BDBManagerTest.java
+END
+TrainBDBIndex.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/girlandboy/bdb/TrainBDBIndex.java
+END

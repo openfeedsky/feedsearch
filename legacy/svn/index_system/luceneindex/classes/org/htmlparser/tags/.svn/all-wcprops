@@ -1,0 +1,221 @@
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags
+END
+TableHeader.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TableHeader.java
+END
+FrameSetTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/FrameSetTag.java
+END
+DoctypeTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/DoctypeTag.java
+END
+OptionTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/OptionTag.java
+END
+TableColumn.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TableColumn.java
+END
+TextareaTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TextareaTag.java
+END
+ProcessingInstructionTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/ProcessingInstructionTag.java
+END
+BaseHrefTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/BaseHrefTag.java
+END
+BulletList.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/BulletList.java
+END
+TableTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TableTag.java
+END
+DefinitionList.java
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/DefinitionList.java
+END
+FrameTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/FrameTag.java
+END
+Bullet.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/Bullet.java
+END
+JspTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/JspTag.java
+END
+LinkTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/LinkTag.java
+END
+BodyTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/BodyTag.java
+END
+HeadingTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/HeadingTag.java
+END
+StyleTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/StyleTag.java
+END
+DefinitionListBullet.java
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/DefinitionListBullet.java
+END
+HeadTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/HeadTag.java
+END
+FormTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/FormTag.java
+END
+ScriptTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/ScriptTag.java
+END
+Span.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/Span.java
+END
+ParagraphTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/ParagraphTag.java
+END
+ObjectTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/ObjectTag.java
+END
+Html.java
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/Html.java
+END
+SelectTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/SelectTag.java
+END
+LabelTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/LabelTag.java
+END
+TitleTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TitleTag.java
+END
+ImageTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/ImageTag.java
+END
+TableRow.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/TableRow.java
+END
+AppletTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/AppletTag.java
+END
+MetaTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/MetaTag.java
+END
+Div.java
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/Div.java
+END
+InputTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/InputTag.java
+END
+CompositeTag.java
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/search/!svn/ver/787/trunk/index_system/luceneindex/html/org/htmlparser/tags/CompositeTag.java
+END

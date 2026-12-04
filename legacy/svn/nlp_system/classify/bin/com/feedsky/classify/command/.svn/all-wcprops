@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/command
+END
+BaseIndexAndGeneratorDict.java
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/command/BaseIndexAndGeneratorDict.java
+END
+Classifyer.java
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/command/Classifyer.java
+END
+LearnerByType.java
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/command/LearnerByType.java
+END
+LearnerByKeyword.java
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/search/!svn/ver/688/trunk/nlp_system/classify/src/com/feedsky/classify/command/LearnerByKeyword.java
+END
